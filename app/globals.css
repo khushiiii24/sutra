@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+/* ───────────────────────── Sutra design tokens ─────────────────────────
+   Cream paper, peacock teal thread, marigold knots, vermilion accents —
+   an Indian-textile palette kept quiet enough for a work tool.          */
+@theme {
+  --color-paper: #f6f1e7;
+  --color-paper-2: #efe7d7;
+  --color-card: #fffdf8;
+  --color-ink: #1c2321;
+  --color-ink-2: #4a524e;
+  --color-ink-3: #868b84;
+  --color-line: #e1d8c6;
+  --color-line-2: #d3c7b0;
+
+  --color-teal: #0f5a55;
+  --color-teal-ink: #0a3e3a;
+  --color-teal-soft: #dcebe5;
+  --color-marigold: #e4a033;
+  --color-marigold-ink: #8a5a0b;
+  --color-marigold-soft: #f8e7c6;
+  --color-vermilion: #cf5530;
+  --color-vermilion-soft: #f6ddd1;
+  --color-indigo: #3a4a96;
+  --color-indigo-soft: #e1e5f4;
+  --color-leaf: #4f7f34;
+  --color-leaf-soft: #e2edd6;
+
+  --font-display: "Fraunces Variable", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --shadow-card: 0 1px 0 rgba(28, 35, 33, 0.04), 0 1px 2px rgba(28, 35, 33, 0.06);
+  --shadow-lift: 0 1px 0 rgba(28, 35, 33, 0.04), 0 12px 32px -12px rgba(28, 35, 33, 0.25);
+  --animate-rise: rise 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-draw: draw 1.6s cubic-bezier(0.6, 0.1, 0.2, 1) both;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes draw {
+  from { stroke-dashoffset: 600; }
+  to { stroke-dashoffset: 0; }
+}
+
+html { background: var(--color-paper); color: var(--color-ink); }
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  /* faint woven texture */
+  background-image:
+    radial-gradient(rgba(28, 35, 33, 0.035) 1px, transparent 1px),
+    radial-gradient(rgba(15, 90, 85, 0.025) 1px, transparent 1px);
+  background-size: 22px 22px, 22px 22px;
+  background-position: 0 0, 11px 11px;
+}
+
+::selection { background: var(--color-marigold-soft); color: var(--color-ink); }
+
+.font-display { font-family: var(--font-display); font-optical-sizing: auto; }
+.font-mono { font-family: var(--font-mono); }
+
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  border-radius: 18px;
+  box-shadow: var(--shadow-card);
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-3);
+}
+
+.thread-underline {
+  background-image: linear-gradient(90deg, var(--color-marigold), var(--color-vermilion));
+  background-size: 100% 3px;
+  background-repeat: no-repeat;
+  background-position: 0 92%;
+}
+
+input, textarea, select { font: inherit; }
+.field {
+  width: 100%;
+  background: #fffefb;
+  border: 1px solid var(--color-line-2);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: var(--color-ink);
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.field:focus { border-color: var(--color-teal); box-shadow: 0 0 0 3px rgba(15, 90, 85, 0.14); }
+.field::placeholder { color: var(--color-ink-3); }
+
+.scroll-thin { scrollbar-width: thin; scrollbar-color: var(--color-line-2) transparent; }
+
+/* score "thread" with knots */
+.knots { background-image: radial-gradient(circle, var(--color-card) 1.4px, transparent 1.6px); background-size: 10px 100%; background-position: 5px 50%; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

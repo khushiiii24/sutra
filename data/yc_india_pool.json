@@ -1,0 +1,3158 @@
+[
+ {
+  "name": "Clear",
+  "slug": "cleartax",
+  "website": "https://clear.in",
+  "oneLiner": "Fintech SaaS platform for invoices, taxes, wealth management & credit.",
+  "teamSize": 900,
+  "industry": "Fintech",
+  "tags": [],
+  "hiring": false,
+  "batch": "Summer 2014",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/cleartax",
+  "curated": true
+ },
+ {
+  "name": "Razorpay",
+  "slug": "razorpay",
+  "website": "https://razorpay.com",
+  "oneLiner": "India's only full-stack financial solutions company for businesses.",
+  "teamSize": 2700,
+  "industry": "Fintech",
+  "tags": [
+   "Banking as a Service",
+   "Fintech",
+   "Payments",
+   "India"
+  ],
+  "hiring": true,
+  "batch": "Winter 2015",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/razorpay",
+  "curated": true
+ },
+ {
+  "name": "Drip Capital",
+  "slug": "drip-capital",
+  "website": "http://dripcapital.com",
+  "oneLiner": "Digital trade finance and B2B commerce company",
+  "teamSize": 280,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech"
+  ],
+  "hiring": true,
+  "batch": "Summer 2015",
+  "status": "Active",
+  "location": "MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/drip-capital",
+  "curated": false
+ },
+ {
+  "name": "RedCarpetUp",
+  "slug": "redcarpetup",
+  "website": "http://redcarpetup.com",
+  "oneLiner": "Credit cards for Indians that banks cannot see",
+  "teamSize": 100,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "India"
+  ],
+  "hiring": false,
+  "batch": "Summer 2015",
+  "status": "Active",
+  "location": "Gurugram, HR, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/redcarpetup",
+  "curated": false
+ },
+ {
+  "name": "GoLorry",
+  "slug": "golorry",
+  "website": "http://www.golorry.com",
+  "oneLiner": "Mobile marketplace for inter-city trucking in India",
+  "teamSize": 30,
+  "industry": "B2B",
+  "tags": [
+   "Marketplace",
+   "Logistics",
+   "India"
+  ],
+  "hiring": false,
+  "batch": "Winter 2016",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India",
+  "ycUrl": "https://www.ycombinator.com/companies/golorry",
+  "curated": false
+ },
+ {
+  "name": "Sanitation and Health Rights in India (SHRI)",
+  "slug": "sanitation-and-health-rights-in-india-shri",
+  "website": "http://www.sanrights.org",
+  "oneLiner": "",
+  "teamSize": 1,
+  "industry": "Unspecified",
+  "tags": [],
+  "hiring": false,
+  "batch": "Winter 2016",
+  "status": "Active",
+  "location": "Boston, MA, USA; BR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/sanitation-and-health-rights-in-india-shri",
+  "curated": false
+ },
+ {
+  "name": "Meesho",
+  "slug": "meesho",
+  "website": "http://www.meesho.com",
+  "oneLiner": "Democratizing internet commerce for everyone in India",
+  "teamSize": 1450,
+  "industry": "B2B",
+  "tags": [
+   "E-commerce",
+   "Retail"
+  ],
+  "hiring": true,
+  "batch": "Summer 2016",
+  "status": "Public",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/meesho",
+  "curated": true
+ },
+ {
+  "name": "Bulk MRO Industrial Supply",
+  "slug": "bulk-mro-industrial-supply",
+  "website": "http://www.bulkmro.com",
+  "oneLiner": "Full Stack Fintech and Supply Chain Platform for Global Trade",
+  "teamSize": 170,
+  "industry": "B2B",
+  "tags": [
+   "Fintech",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Winter 2017",
+  "status": "Active",
+  "location": "Mumbai, MH, India; New York, NY, USA",
+  "ycUrl": "https://www.ycombinator.com/companies/bulk-mro-industrial-supply",
+  "curated": false
+ },
+ {
+  "name": "Wifi Dabba, Inc.",
+  "slug": "wifi-dabba-inc",
+  "website": "https://dabba.com",
+  "oneLiner": "Decentralised broadband connectivity.",
+  "teamSize": 21,
+  "industry": "Consumer",
+  "tags": [
+   "Hardware",
+   "Crypto / Web3",
+   "Telecommunications"
+  ],
+  "hiring": true,
+  "batch": "Winter 2017",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/wifi-dabba-inc",
+  "curated": false
+ },
+ {
+  "name": "OneFin",
+  "slug": "onefin",
+  "website": "https://www.onefin.in",
+  "oneLiner": "Shopify for Financial Services",
+  "teamSize": 50,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "SaaS",
+   "API"
+  ],
+  "hiring": true,
+  "batch": "Winter 2017",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/onefin",
+  "curated": false
+ },
+ {
+  "name": "Dost Education",
+  "slug": "dost-education",
+  "website": "http://www.dosteducation.com",
+  "oneLiner": "Getting kids ready for school in India.",
+  "teamSize": 30,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "Nonprofit",
+   "India",
+   "Data Science"
+  ],
+  "hiring": false,
+  "batch": "Winter 2017",
+  "status": "Active",
+  "location": "Delhi, DL, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/dost-education",
+  "curated": false
+ },
+ {
+  "name": "Cashfree Payments",
+  "slug": "cashfree-payments",
+  "website": "https://www.cashfree.com",
+  "oneLiner": "Next-gen digital payments provider for India.",
+  "teamSize": 200,
+  "industry": "Fintech",
+  "tags": [
+   "Payments",
+   "India"
+  ],
+  "hiring": true,
+  "batch": "Summer 2017",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/cashfree-payments",
+  "curated": true
+ },
+ {
+  "name": "Groww",
+  "slug": "groww",
+  "website": "https://groww.in",
+  "oneLiner": "Making financial services simple, transparent and delightful. ",
+  "teamSize": 1050,
+  "industry": "Fintech",
+  "tags": [
+   "India",
+   "Investing"
+  ],
+  "hiring": true,
+  "batch": "Winter 2018",
+  "status": "Public",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/groww",
+  "curated": true
+ },
+ {
+  "name": "AlgoSurg Inc",
+  "slug": "algosurg-inc",
+  "website": "http://www.algosurg.ai",
+  "oneLiner": "Surgical AI for medical device companies: Patient scan to robot-ready…",
+  "teamSize": 3,
+  "industry": "Healthcare",
+  "tags": [
+   "Robotic Surgery",
+   "Medical Devices",
+   "Healthcare IT",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Winter 2018",
+  "status": "Active",
+  "location": "MH, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/algosurg-inc",
+  "curated": false
+ },
+ {
+  "name": "Helloverify",
+  "slug": "helloverify",
+  "website": "https://www.helloverify.ae",
+  "oneLiner": "Helloverify is a background screening platform (Checkr for India).  ",
+  "teamSize": 600,
+  "industry": "B2B",
+  "tags": [
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Winter 2018",
+  "status": "Active",
+  "location": "Noida, UP, India",
+  "ycUrl": "https://www.ycombinator.com/companies/helloverify",
+  "curated": false
+ },
+ {
+  "name": "ZiffyHomes",
+  "slug": "ziffyhomes",
+  "website": "https://www.ziffyhomes.com",
+  "oneLiner": "ZiffyHomes is managed corporate housing for white collar employees in…",
+  "teamSize": 57,
+  "industry": "Real Estate and Construction",
+  "tags": [
+   "Real Estate",
+   "India"
+  ],
+  "hiring": true,
+  "batch": "Summer 2018",
+  "status": "Active",
+  "location": "Gurugram, HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/ziffyhomes",
+  "curated": false
+ },
+ {
+  "name": "Khatabook",
+  "slug": "khatabook",
+  "website": "https://khatabook.com",
+  "oneLiner": "Manage your ledgers and avail Financial Services like Lending on your…",
+  "teamSize": 350,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech"
+  ],
+  "hiring": false,
+  "batch": "Summer 2018",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/khatabook",
+  "curated": true
+ },
+ {
+  "name": "Leena AI",
+  "slug": "leena-ai",
+  "website": "https://www.leena.ai",
+  "oneLiner": "We at Leena AI build a virtual assistant that answers employee's…",
+  "teamSize": 500,
+  "industry": "B2B",
+  "tags": [
+   "Generative AI",
+   "Chatbot",
+   "Enterprise Software",
+   "AI",
+   "AI Assistant"
+  ],
+  "hiring": true,
+  "batch": "Summer 2018",
+  "status": "Active",
+  "location": "New York City, NY, USA; New Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/leena-ai",
+  "curated": true
+ },
+ {
+  "name": "OkCredit",
+  "slug": "okcredit",
+  "website": "https://www.okcredit.in",
+  "oneLiner": "Simple and secure bookkeeping for Indian businesses.",
+  "teamSize": 70,
+  "industry": "Fintech",
+  "tags": [
+   "FinOps",
+   "Fintech",
+   "Payments",
+   "Finance",
+   "India",
+   "SMB"
+  ],
+  "hiring": false,
+  "batch": "Summer 2018",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/okcredit",
+  "curated": true
+ },
+ {
+  "name": "Swadesh",
+  "slug": "swadesh",
+  "website": "http://www.swadesh.co",
+  "oneLiner": "We setup Immigrants with a free US Bank Account, Credit Card, SIM…",
+  "teamSize": 10,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Remittances",
+   "Immigration"
+  ],
+  "hiring": true,
+  "batch": "Summer 2019",
+  "status": "Active",
+  "location": "New York City, NY, USA; New Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/swadesh",
+  "curated": false
+ },
+ {
+  "name": "Skill-lync",
+  "slug": "skill-lync",
+  "website": "http://skill-lync.com",
+  "oneLiner": "Online engineering college for India. Learn technical skills & get…",
+  "teamSize": 3000,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "Income Share Agreements",
+   "eLearning"
+  ],
+  "hiring": false,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "Chennai, TN, India",
+  "ycUrl": "https://www.ycombinator.com/companies/skill-lync",
+  "curated": false
+ },
+ {
+  "name": "Mudrex",
+  "slug": "mudrex",
+  "website": "https://mudrex.com",
+  "oneLiner": "India's largest crypto investing paltform",
+  "teamSize": 11,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Crypto / Web3"
+  ],
+  "hiring": false,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/mudrex",
+  "curated": false
+ },
+ {
+  "name": "AccioJob",
+  "slug": "acciojob",
+  "website": "https://acciojob.com",
+  "oneLiner": "Offline-first tech skilling and placement for India",
+  "teamSize": 120,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "Recruiting",
+   "Edtech"
+  ],
+  "hiring": false,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "Gurugram, HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/acciojob",
+  "curated": false
+ },
+ {
+  "name": "Edyst",
+  "slug": "edyst",
+  "website": "https://edyst.com",
+  "oneLiner": "Edyst is a peer-to-peer online learning platform where students learn…",
+  "teamSize": 11,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "Recruiting"
+  ],
+  "hiring": false,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India",
+  "ycUrl": "https://www.ycombinator.com/companies/edyst",
+  "curated": false
+ },
+ {
+  "name": "Exly",
+  "slug": "exly",
+  "website": "https://exlyapp.com",
+  "oneLiner": "One stop shop for creators to launch, manage & grow their knowledge…",
+  "teamSize": 95,
+  "industry": "Consumer",
+  "tags": [
+   "SaaS",
+   "Productivity",
+   "Marketing",
+   "CRM",
+   "Creator Economy"
+  ],
+  "hiring": false,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "New Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/exly",
+  "curated": false
+ },
+ {
+  "name": "Cityfurnish",
+  "slug": "cityfurnish",
+  "website": "https://cityfurnish.com",
+  "oneLiner": "Cityfurnish - Commitment-free furniture rentals for a better you!",
+  "teamSize": 90,
+  "industry": "Consumer",
+  "tags": [
+   "Fintech",
+   "Housing"
+  ],
+  "hiring": true,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "New Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/cityfurnish",
+  "curated": false
+ },
+ {
+  "name": "Pulse Active Stations Network",
+  "slug": "pulse-active-stations-network",
+  "website": "http://www.getpulse.in",
+  "oneLiner": "We are a connected network of smart health machines in India.",
+  "teamSize": 10,
+  "industry": "Healthcare",
+  "tags": [
+   "Health Tech",
+   "India"
+  ],
+  "hiring": false,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India; India",
+  "ycUrl": "https://www.ycombinator.com/companies/pulse-active-stations-network",
+  "curated": false
+ },
+ {
+  "name": "Dockup",
+  "slug": "dockup",
+  "website": "https://getdockup.com",
+  "oneLiner": "On demand ephemeral environments to run manual and automated tests.",
+  "teamSize": 4,
+  "industry": "B2B",
+  "tags": [
+   "DevOps"
+  ],
+  "hiring": false,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Mountain View, CA, USA",
+  "ycUrl": "https://www.ycombinator.com/companies/dockup",
+  "curated": false
+ },
+ {
+  "name": "Inito",
+  "slug": "inito",
+  "website": "https://www.inito.com",
+  "oneLiner": "Enabling better self care with at-home hormone tracking.",
+  "teamSize": 100,
+  "industry": "Healthcare",
+  "tags": [
+   "Fertility Tech",
+   "Health Tech",
+   "Digital Health",
+   "Women's Health"
+  ],
+  "hiring": true,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "Dubai, Dubai, United Arab Emirates; Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/inito",
+  "curated": true
+ },
+ {
+  "name": "Taali Inc",
+  "slug": "taali-inc",
+  "website": "https://www.taalifoods.com",
+  "oneLiner": "Taali is creating popcorn 2.0 from popped water lily seeds",
+  "teamSize": 0,
+  "industry": "Consumer",
+  "tags": [
+   "Grocery"
+  ],
+  "hiring": false,
+  "batch": "Winter 2019",
+  "status": "Active",
+  "location": "Mumbai, MH, India; New York, NY, USA",
+  "ycUrl": "https://www.ycombinator.com/companies/taali-inc",
+  "curated": false
+ },
+ {
+  "name": "Binks",
+  "slug": "binks",
+  "website": "https://getbinks.com",
+  "oneLiner": "A zero inventory, zero returns factory-to-consumer apparel company",
+  "teamSize": 70,
+  "industry": "Consumer",
+  "tags": [
+   "Sustainable Fashion",
+   "Consumer",
+   "E-commerce",
+   "Supply Chain"
+  ],
+  "hiring": true,
+  "batch": "Summer 2019",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/binks",
+  "curated": false
+ },
+ {
+  "name": "Lokal",
+  "slug": "lokal",
+  "website": "https://www.getlokalapp.com",
+  "oneLiner": "Local news, information and classifieds for India's small town users",
+  "teamSize": 24,
+  "industry": "Consumer",
+  "tags": [
+   "Social Media"
+  ],
+  "hiring": false,
+  "batch": "Summer 2019",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/lokal",
+  "curated": false
+ },
+ {
+  "name": "DocVita",
+  "slug": "docvita",
+  "website": "https://docvita.com",
+  "oneLiner": "Telehealth provider for India.",
+  "teamSize": 14,
+  "industry": "Healthcare",
+  "tags": [
+   "Marketplace",
+   "Consumer Health Services",
+   "Telemedicine",
+   "Mental Health"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/docvita",
+  "curated": false
+ },
+ {
+  "name": "Vahan",
+  "slug": "vahan",
+  "website": "https://vahan.ai",
+  "oneLiner": "AI recruiter for India's massive blue-collar workforce",
+  "teamSize": 85,
+  "industry": "B2B",
+  "tags": [
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Summer 2019",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/vahan",
+  "curated": true
+ },
+ {
+  "name": "Digi-Prex",
+  "slug": "digi-prex",
+  "website": "http://www.digi-prex.com",
+  "oneLiner": "Subscription pharmacy for patients with chronic diseases",
+  "teamSize": 32,
+  "industry": "Healthcare",
+  "tags": [],
+  "hiring": false,
+  "batch": "Summer 2019",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India",
+  "ycUrl": "https://www.ycombinator.com/companies/digi-prex",
+  "curated": false
+ },
+ {
+  "name": "Loop Health",
+  "slug": "loop-health",
+  "website": "http://www.loophealth.com",
+  "oneLiner": "Modern & comprehensive health insurance plan for employees in India",
+  "teamSize": 27,
+  "industry": "Healthcare",
+  "tags": [
+   "Healthcare",
+   "Insurance",
+   "Primary Care"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/loop-health",
+  "curated": true
+ },
+ {
+  "name": "FamPay",
+  "slug": "fampay",
+  "website": "https://fampay.in",
+  "oneLiner": "India’s first neobank for teenagers",
+  "teamSize": 24,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Payments"
+  ],
+  "hiring": true,
+  "batch": "Summer 2019",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/fampay",
+  "curated": true
+ },
+ {
+  "name": "Kosh",
+  "slug": "kosh",
+  "website": "https://getkosh.com",
+  "oneLiner": "Creating Microfinance 2.0.",
+  "teamSize": 56,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Social",
+   "India",
+   "Consumer Finance",
+   "Diversity & Inclusion"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Gurugram, HR, India; HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/kosh",
+  "curated": false
+ },
+ {
+  "name": "StayQrious",
+  "slug": "stayqrious",
+  "website": "https://stayqrious.com",
+  "oneLiner": "StayQrious helps kids in India learn through online group classes,…",
+  "teamSize": 29,
+  "industry": "Education",
+  "tags": [
+   "eLearning",
+   "India",
+   "Kids"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/stayqrious",
+  "curated": false
+ },
+ {
+  "name": "UrbanKisaan",
+  "slug": "urbankisaan",
+  "website": "https://www.urbankisaan.com",
+  "oneLiner": "Foundation models and autonomous chambers for plant biology",
+  "teamSize": 53,
+  "industry": "Industrials",
+  "tags": [
+   "Biotech",
+   "Agriculture",
+   "AI",
+   "Sustainable Agriculture",
+   "Biotechnology"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India",
+  "ycUrl": "https://www.ycombinator.com/companies/urbankisaan",
+  "curated": false
+ },
+ {
+  "name": "farmtheory",
+  "slug": "farmtheory",
+  "website": "http://farmtheory.in",
+  "oneLiner": "India's first vegetable delivery service to restaurants with a hack",
+  "teamSize": 65,
+  "industry": "B2B",
+  "tags": [
+   "Marketplace",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/farmtheory",
+  "curated": false
+ },
+ {
+  "name": "TagMango",
+  "slug": "tagmango",
+  "website": "https://www.tagmango.com",
+  "oneLiner": "Monetisation tool for the Indian creator economy",
+  "teamSize": 30,
+  "industry": "Consumer",
+  "tags": [
+   "India",
+   "Creator Economy"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Kolkata, WB, India",
+  "ycUrl": "https://www.ycombinator.com/companies/tagmango",
+  "curated": false
+ },
+ {
+  "name": "Morphle Labs",
+  "slug": "morphle-labs",
+  "website": "https://morphlelabs.com",
+  "oneLiner": "Robotic Automation for cancer diagnostics - Robotic Microscopes &…",
+  "teamSize": 65,
+  "industry": "Healthcare",
+  "tags": [
+   "Hardware",
+   "Robotics",
+   "Health Tech",
+   "Medical Devices",
+   "Automation"
+  ],
+  "hiring": true,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/morphle-labs",
+  "curated": true
+ },
+ {
+  "name": "Zeo Route Planner",
+  "slug": "zeo-route-planner",
+  "website": "https://zeorouteplanner.com",
+  "oneLiner": "Route Optimisation platform for SMB in delivery & home services.",
+  "teamSize": 15,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "B2B",
+   "Logistics",
+   "Supply Chain",
+   "Transportation"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "San Francisco, CA, USA; MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/zeo-route-planner",
+  "curated": false
+ },
+ {
+  "name": "Hiration",
+  "slug": "hiration",
+  "website": "https://www.hiration.com",
+  "oneLiner": "We help job seekers quickly create resumes that get 2X more interviews",
+  "teamSize": 22,
+  "industry": "Consumer",
+  "tags": [
+   "Marketplace",
+   "SaaS",
+   "Recruiting"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "New Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/hiration",
+  "curated": false
+ },
+ {
+  "name": "Anatomic",
+  "slug": "anatomic",
+  "website": "https://askanatomic.com",
+  "oneLiner": "Real-world healthcare data for medical AI",
+  "teamSize": 3,
+  "industry": "Healthcare",
+  "tags": [
+   "B2B",
+   "Digital Health",
+   "Healthcare",
+   "Data Labeling",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Gurugram, HR, India; Noida, UP, India",
+  "ycUrl": "https://www.ycombinator.com/companies/anatomic",
+  "curated": false
+ },
+ {
+  "name": "EduRev",
+  "slug": "edurev",
+  "website": "http://edurev.in",
+  "oneLiner": "Learning App for 400M Indian Students like a Netflix for Education",
+  "teamSize": 24,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "eLearning",
+   "India"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Chandigarh, CH, India; CH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/edurev",
+  "curated": false
+ },
+ {
+  "name": "Spenny",
+  "slug": "spenny",
+  "website": "http://spennyapp.com",
+  "oneLiner": "Acorns for India. Every time you swipe you make a digital…",
+  "teamSize": 2,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "India",
+   "Investing"
+  ],
+  "hiring": false,
+  "batch": "Winter 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/spenny",
+  "curated": false
+ },
+ {
+  "name": "Volopay",
+  "slug": "volopay",
+  "website": "https://www.volopay.com",
+  "oneLiner": "Brex for South East Asia - Corporate cards & automated payments.",
+  "teamSize": 11,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "SaaS",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Singapore, Singapore; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/volopay",
+  "curated": false
+ },
+ {
+  "name": "Explorex",
+  "slug": "explorex",
+  "website": "https://explorex.co",
+  "oneLiner": "Ecosystem Platform for Restaurants in India",
+  "teamSize": 25,
+  "industry": "Consumer",
+  "tags": [
+   "Marketplace",
+   "Consumer"
+  ],
+  "hiring": true,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/explorex",
+  "curated": false
+ },
+ {
+  "name": "Farmako Healthcare",
+  "slug": "farmako-healthcare",
+  "website": "https://farmako.ai",
+  "oneLiner": "India's fastest medicine delivery in just 30 minutes",
+  "teamSize": 40,
+  "industry": "Healthcare",
+  "tags": [
+   "Health Tech",
+   "Delivery",
+   "Digital Health",
+   "Healthcare"
+  ],
+  "hiring": false,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "Gurugram, HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/farmako-healthcare",
+  "curated": false
+ },
+ {
+  "name": "Cradle",
+  "slug": "cradle",
+  "website": "https://www.cradlefinance.com",
+  "oneLiner": "B2B payments network in India",
+  "teamSize": 2,
+  "industry": "B2B",
+  "tags": [
+   "Fintech"
+  ],
+  "hiring": false,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/cradle",
+  "curated": false
+ },
+ {
+  "name": "Statiq.",
+  "slug": "statiq",
+  "website": "https://statiq.in",
+  "oneLiner": "India's Largest EV charging network",
+  "teamSize": 200,
+  "industry": "Industrials",
+  "tags": [
+   "Marketplace",
+   "Climate",
+   "Electric Vehicles"
+  ],
+  "hiring": false,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "Gurugram, HR, India; Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/statiq",
+  "curated": false
+ },
+ {
+  "name": "WareIQ",
+  "slug": "wareiq",
+  "website": "https://www.wareiq.com",
+  "oneLiner": "Amazon-prime like logistics for eCommerce companies in India",
+  "teamSize": 50,
+  "industry": "B2B",
+  "tags": [
+   "Warehouse Management Tech",
+   "B2B",
+   "Supply Chain"
+  ],
+  "hiring": false,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/wareiq",
+  "curated": false
+ },
+ {
+  "name": "Decentro",
+  "slug": "decentro",
+  "website": "https://decentro.tech",
+  "oneLiner": "API Platform for Banking Integrations (Plaid for India and APAC)",
+  "teamSize": 60,
+  "industry": "B2B",
+  "tags": [
+   "Banking as a Service",
+   "Fintech",
+   "API"
+  ],
+  "hiring": false,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Delhi, DL, India; Singapore, Singapore",
+  "ycUrl": "https://www.ycombinator.com/companies/decentro",
+  "curated": true
+ },
+ {
+  "name": "Orange Health Labs",
+  "slug": "orange-health-labs",
+  "website": "http://www.orangehealth.in",
+  "oneLiner": "India's leading on-demand diagnostics company",
+  "teamSize": 2000,
+  "industry": "Healthcare",
+  "tags": [
+   "Consumer Health Services",
+   "Health Tech",
+   "Healthcare",
+   "Diagnostics"
+  ],
+  "hiring": false,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/orange-health-labs",
+  "curated": false
+ },
+ {
+  "name": "MedPiper Technologies, Inc",
+  "slug": "medpiper-technologies-inc",
+  "website": "https://www.medpiper.com",
+  "oneLiner": "Insurance and risk infrastructure for businesses",
+  "teamSize": 55,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "B2B",
+   "Insurance",
+   "Infrastructure",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/medpiper-technologies-inc",
+  "curated": false
+ },
+ {
+  "name": "Zuddl",
+  "slug": "zuddl",
+  "website": "http://www.zuddl.com",
+  "oneLiner": "Zuddl is a modular platform for events and webinars that helps event…",
+  "teamSize": 120,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "B2B"
+  ],
+  "hiring": true,
+  "batch": "Summer 2020",
+  "status": "Active",
+  "location": "San Francisco, CA, USA; TS, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/zuddl",
+  "curated": true
+ },
+ {
+  "name": "RocketSDR",
+  "slug": "rocketsdr",
+  "website": "https://rocketsdr.ai",
+  "oneLiner": "AI Native Sales Outreach Platform",
+  "teamSize": 30,
+  "industry": "B2B",
+  "tags": [
+   "Sales",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/rocketsdr",
+  "curated": false
+ },
+ {
+  "name": "GroMo",
+  "slug": "gromo",
+  "website": "https://www.gromo.in",
+  "oneLiner": "App for independent agents to sell financial products in India",
+  "teamSize": 100,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Insurance"
+  ],
+  "hiring": true,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Gurugram, HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/gromo",
+  "curated": false
+ },
+ {
+  "name": "Flux Auto",
+  "slug": "flux-auto",
+  "website": "https://fluxauto.ai",
+  "oneLiner": "Physical AI for Warehouses and Factories",
+  "teamSize": 56,
+  "industry": "Industrials",
+  "tags": [
+   "Autonomous Trucking",
+   "Hard Tech",
+   "Robotics",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/flux-auto",
+  "curated": false
+ },
+ {
+  "name": "Weekday",
+  "slug": "weekday",
+  "website": "https://weekday.works",
+  "oneLiner": "AI recruiter that runs outbound sourcing campaigns to find top talent",
+  "teamSize": 38,
+  "industry": "B2B",
+  "tags": [
+   "B2B",
+   "Recruiting"
+  ],
+  "hiring": true,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/weekday",
+  "curated": true
+ },
+ {
+  "name": "Zepto",
+  "slug": "zepto",
+  "website": "https://www.zeptonow.com",
+  "oneLiner": "10-Minute Grocery Delivery in India",
+  "teamSize": 1300,
+  "industry": "Consumer",
+  "tags": [
+   "Grocery",
+   "Delivery"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/zepto",
+  "curated": true
+ },
+ {
+  "name": "Pragmatic Leaders (Ankai Inc)",
+  "slug": "pragmatic-leaders-ankai-inc",
+  "website": "https://pragmaticleaders.io, https://ostronaut.com",
+  "oneLiner": "AI-powered Corporate Training: Faster, Smarter, and More Effective",
+  "teamSize": 10,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "eLearning",
+   "Sales Enablement",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Gurugram, HR, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/pragmatic-leaders-ankai-inc",
+  "curated": false
+ },
+ {
+  "name": "CashBook",
+  "slug": "cashbook",
+  "website": "https://cashbook.in",
+  "oneLiner": "Ramp for Indian Businesses - UPI Wallets for Employee Expenses",
+  "teamSize": 4,
+  "industry": "B2B",
+  "tags": [
+   "Fintech",
+   "SaaS",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/cashbook",
+  "curated": false
+ },
+ {
+  "name": "Bimaplan",
+  "slug": "bimaplan",
+  "website": "https://www.bimaplan.co",
+  "oneLiner": "Affordable insurance for the next billion Indians",
+  "teamSize": 30,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Microinsurance"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/bimaplan",
+  "curated": false
+ },
+ {
+  "name": "Kodo",
+  "slug": "kodo",
+  "website": "https://www.kodo.com",
+  "oneLiner": "Corporate card & spend management platform for Indian startups",
+  "teamSize": 45,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech"
+  ],
+  "hiring": true,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/kodo",
+  "curated": false
+ },
+ {
+  "name": "GimBooks",
+  "slug": "gimbooks",
+  "website": "https://gimbooks.com",
+  "oneLiner": "GimBooks makes Bookkeeping Easy for small business owners",
+  "teamSize": 16,
+  "industry": "B2B",
+  "tags": [
+   "Fintech",
+   "SaaS",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Raipur, CT, India",
+  "ycUrl": "https://www.ycombinator.com/companies/gimbooks",
+  "curated": false
+ },
+ {
+  "name": "zingbus",
+  "slug": "zingbus",
+  "website": "https://www.zingbus.com",
+  "oneLiner": "Platform for bus travel across Indian cities",
+  "teamSize": 40,
+  "industry": "Consumer",
+  "tags": [
+   "Marketplace",
+   "Travel"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Gurugram, HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/zingbus",
+  "curated": false
+ },
+ {
+  "name": "Veera Health",
+  "slug": "veera-health",
+  "website": "https://www.veerahealth.com",
+  "oneLiner": "We treat women with Polycystic Ovary Syndrome in India",
+  "teamSize": 4,
+  "industry": "Healthcare",
+  "tags": [
+   "Consumer Health Services",
+   "Femtech"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/veera-health",
+  "curated": false
+ },
+ {
+  "name": "Codingal",
+  "slug": "codingal",
+  "website": "https://www.codingal.com",
+  "oneLiner": "Leading online after-school for kids & teens to learn AI & coding",
+  "teamSize": 100,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "eLearning",
+   "Edtech"
+  ],
+  "hiring": true,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/codingal",
+  "curated": true
+ },
+ {
+  "name": "Tilt",
+  "slug": "tilt-2",
+  "website": "https://tilt.bike",
+  "oneLiner": "Bringing the joy of cycling to millions of Indians",
+  "teamSize": 12,
+  "industry": "Consumer",
+  "tags": [
+   "Hardware",
+   "Consumer",
+   "Fitness",
+   "India",
+   "Mobility"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/tilt-2",
+  "curated": false
+ },
+ {
+  "name": "Unschool",
+  "slug": "unschool",
+  "website": "https://www.unschool.in",
+  "oneLiner": "Learn, Intern and become Industry-Ready",
+  "teamSize": 35,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "eLearning"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India",
+  "ycUrl": "https://www.ycombinator.com/companies/unschool",
+  "curated": false
+ },
+ {
+  "name": "ZOKO",
+  "slug": "zoko",
+  "website": "https://www.zoko.io",
+  "oneLiner": "Better Business on WhatsApp",
+  "teamSize": 18,
+  "industry": "B2B",
+  "tags": [
+   "Generative AI",
+   "SaaS",
+   "E-commerce"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/zoko",
+  "curated": false
+ },
+ {
+  "name": "Reclaim Protocol",
+  "slug": "reclaim-protocol",
+  "website": "https://reclaimprotocol.org",
+  "oneLiner": "Education, Employment, Loyalty verification. Global & Compliant.",
+  "teamSize": 17,
+  "industry": "B2B",
+  "tags": [
+   "Identity",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/reclaim-protocol",
+  "curated": false
+ },
+ {
+  "name": "Redcliffe Lifetech",
+  "slug": "redcliffe-lifetech",
+  "website": "http://redcliffelabs.com",
+  "oneLiner": "Redcliffe Labs is India's Largest Omni-channel Diagnostics platform ",
+  "teamSize": 3500,
+  "industry": "Healthcare",
+  "tags": [
+   "Consumer Health Services",
+   "Health Tech",
+   "Digital Health",
+   "Healthcare",
+   "Diagnostics"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Delhi, DL, India; Gurugram, HR, India; Noida, UP, India",
+  "ycUrl": "https://www.ycombinator.com/companies/redcliffe-lifetech",
+  "curated": false
+ },
+ {
+  "name": "Betterhalf",
+  "slug": "betterhalf",
+  "website": "https://betterhalf.ai",
+  "oneLiner": "India’s first and only marriage super app",
+  "teamSize": 25,
+  "industry": "Consumer",
+  "tags": [
+   "Dating",
+   "India"
+  ],
+  "hiring": true,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/betterhalf",
+  "curated": false
+ },
+ {
+  "name": "Zealth",
+  "slug": "zealth",
+  "website": "https://zealth-ai.com",
+  "oneLiner": "Software for remote monitoring of cancer patients",
+  "teamSize": 2,
+  "industry": "Healthcare",
+  "tags": [
+   "Health Tech",
+   "Remote",
+   "Oncology"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/zealth",
+  "curated": false
+ },
+ {
+  "name": "Swadesi Way",
+  "slug": "swadesi-way",
+  "website": "https://swadesiway.com",
+  "oneLiner": "Healthy organic food that creates a positive impact",
+  "teamSize": 9,
+  "industry": "Consumer",
+  "tags": [
+   "Grocery",
+   "Consumer",
+   "Climate",
+   "E-commerce",
+   "Food"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Delhi, DL, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/swadesi-way",
+  "curated": false
+ },
+ {
+  "name": "BusinessOnBot",
+  "slug": "businessonbot",
+  "website": "https://www.businessonbot.com",
+  "oneLiner": "Automated user acquisition & selling on WhatsApp for businesses",
+  "teamSize": 25,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "E-commerce",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/businessonbot",
+  "curated": false
+ },
+ {
+  "name": "Voosh",
+  "slug": "voosh",
+  "website": "https://voosh.ai",
+  "oneLiner": "Making Restaurants more data-driven!",
+  "teamSize": 15,
+  "industry": "B2B",
+  "tags": [
+   "Food Tech"
+  ],
+  "hiring": false,
+  "batch": "Winter 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/voosh",
+  "curated": false
+ },
+ {
+  "name": "marketfeed",
+  "slug": "marketfeed",
+  "website": "https://marketfeed.com",
+  "oneLiner": "Helping Indians make better financial decisions.",
+  "teamSize": 18,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Trading",
+   "Stocks"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/marketfeed",
+  "curated": false
+ },
+ {
+  "name": "Karbon Card",
+  "slug": "karbon-card",
+  "website": "https://www.karboncard.com",
+  "oneLiner": "Corporate Card solution for Indian businesses",
+  "teamSize": 144,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/karbon-card",
+  "curated": false
+ },
+ {
+  "name": "FrontPage",
+  "slug": "frontpage",
+  "website": "https://front.page",
+  "oneLiner": "Community for 100M Indian Financial Market Traders & Investors",
+  "teamSize": 5,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Community"
+  ],
+  "hiring": true,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/frontpage",
+  "curated": false
+ },
+ {
+  "name": "Kalam Labs",
+  "slug": "kalam-labs",
+  "website": "http://www.kalamlabs.in",
+  "oneLiner": "Autonomous Stratospheric UAVs",
+  "teamSize": 10,
+  "industry": "Industrials",
+  "tags": [
+   "Hard Tech",
+   "Hardware",
+   "Drones",
+   "Aerospace",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "India",
+  "ycUrl": "https://www.ycombinator.com/companies/kalam-labs",
+  "curated": false
+ },
+ {
+  "name": "Koshex",
+  "slug": "koshex",
+  "website": "https://www.koshex.com",
+  "oneLiner": "Automating wealth creation for 400M Indian millennials",
+  "teamSize": 21,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/koshex",
+  "curated": false
+ },
+ {
+  "name": "Coulomb AI",
+  "slug": "coulomb-ai",
+  "website": "https://coulomb.ai",
+  "oneLiner": "Battery Observability Platform for Electric Vehicles",
+  "teamSize": 10,
+  "industry": "B2B",
+  "tags": [
+   "Climate",
+   "Electric Vehicles",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/coulomb-ai",
+  "curated": false
+ },
+ {
+  "name": "ODWEN",
+  "slug": "odwen",
+  "website": "https://www.odwen.co.in",
+  "oneLiner": "AirBnB for Small Warehouses",
+  "teamSize": 21,
+  "industry": "B2B",
+  "tags": [
+   "Marketplace",
+   "Warehouse Management Tech",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/odwen",
+  "curated": false
+ },
+ {
+  "name": "SalaryBook",
+  "slug": "salarybook",
+  "website": "https://salarybook.co.in",
+  "oneLiner": "Mobile first solution for Payroll, employee & expense management",
+  "teamSize": 7,
+  "industry": "B2B",
+  "tags": [
+   "Fintech",
+   "SaaS",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/salarybook",
+  "curated": false
+ },
+ {
+  "name": "Rivia.AI",
+  "slug": "rivia-ai",
+  "website": "https://rivia.ai",
+  "oneLiner": "Interactive Product Demos",
+  "teamSize": 5,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "B2B",
+   "Sales"
+  ],
+  "hiring": true,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/rivia-ai",
+  "curated": false
+ },
+ {
+  "name": "Advantage Club",
+  "slug": "advantage-club",
+  "website": "https://www.advantageclub.co",
+  "oneLiner": "Global platform for employee engagement with rewards&flexible benefits",
+  "teamSize": 220,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "Human Resources",
+   "B2B",
+   "HR Tech"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Gurugram, HR, India; San Francisco, CA, USA; Bengaluru, KA, India; Chicago, IL, USA; Mumbai, MH, India; Manila, NCR, Philippines; Dubai, Dubai, United Arab Emirates; Singapore, Singapore",
+  "ycUrl": "https://www.ycombinator.com/companies/advantage-club",
+  "curated": false
+ },
+ {
+  "name": "Swipe",
+  "slug": "swipe-2",
+  "website": "https://getswipe.in",
+  "oneLiner": "Super AI Accountant for SMBs",
+  "teamSize": 60,
+  "industry": "B2B",
+  "tags": [
+   "Fintech",
+   "SaaS",
+   "B2B",
+   "AI",
+   "AI Assistant"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India",
+  "ycUrl": "https://www.ycombinator.com/companies/swipe-2",
+  "curated": false
+ },
+ {
+  "name": "AlgoUniversity",
+  "slug": "algouniversity",
+  "website": "http://algouniversity.com",
+  "oneLiner": "Building Job driven Virtual Tech University for India 🇮🇳",
+  "teamSize": 40,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "Income Share Agreements",
+   "eLearning"
+  ],
+  "hiring": true,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/algouniversity",
+  "curated": false
+ },
+ {
+  "name": "Neodocs",
+  "slug": "neodocs",
+  "website": "https://www.neodocs.in",
+  "oneLiner": "Instant lab tests on your smartphone",
+  "teamSize": 20,
+  "industry": "Healthcare",
+  "tags": [
+   "Consumer Health Services",
+   "Medical Devices",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/neodocs",
+  "curated": false
+ },
+ {
+  "name": "AppX",
+  "slug": "appx",
+  "website": "https://appx.co.in",
+  "oneLiner": "AppX helps social media creators launch their own mobile apps.",
+  "teamSize": 30,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "SaaS",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "New Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/appx",
+  "curated": false
+ },
+ {
+  "name": "Ivy Homes",
+  "slug": "ivy-homes",
+  "website": "https://ivy.homes",
+  "oneLiner": "We make instant offers to buy homes in India",
+  "teamSize": 80,
+  "industry": "Real Estate and Construction",
+  "tags": [
+   "Proptech"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/ivy-homes",
+  "curated": false
+ },
+ {
+  "name": "SalaryBox",
+  "slug": "salarybox",
+  "website": "https://salarybox.in",
+  "oneLiner": "Gusto for India",
+  "teamSize": 40,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "B2B",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Gurugram, HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/salarybox",
+  "curated": false
+ },
+ {
+  "name": "Enerjazz",
+  "slug": "enerjazz",
+  "website": "https://www.enerjazz.tech",
+  "oneLiner": "Making electric vehicle batteries affordable ",
+  "teamSize": 9,
+  "industry": "Industrials",
+  "tags": [
+   "Climate"
+  ],
+  "hiring": true,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "San Francisco, CA, USA; Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/enerjazz",
+  "curated": false
+ },
+ {
+  "name": "Spark Studio",
+  "slug": "spark-studio",
+  "website": "https://sparkstudio.co",
+  "oneLiner": "The most magical personal Voice-Led AI English Learning Buddy for Kids",
+  "teamSize": 27,
+  "industry": "Education",
+  "tags": [
+   "AI-Enhanced Learning",
+   "Education",
+   "Generative AI",
+   "eLearning",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/spark-studio",
+  "curated": false
+ },
+ {
+  "name": "Writesonic",
+  "slug": "writesonic",
+  "website": "https://writesonic.com",
+  "oneLiner": "Track & Boost Your Brand’s Visibility in AI Search",
+  "teamSize": 35,
+  "industry": "B2B",
+  "tags": [
+   "Generative AI",
+   "SaaS",
+   "B2B",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "New Delhi, DL, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/writesonic",
+  "curated": true
+ },
+ {
+  "name": "Infer",
+  "slug": "infer",
+  "website": "https://www.infer.so",
+  "oneLiner": "Operating system for insurance agencies",
+  "teamSize": 9,
+  "industry": "B2B",
+  "tags": [],
+  "hiring": true,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/infer",
+  "curated": false
+ },
+ {
+  "name": "Stownest",
+  "slug": "stownest",
+  "website": "https://stownest.com",
+  "oneLiner": "Flexible On-Demand Storage Space for Household, SMEs & Travellers.",
+  "teamSize": 80,
+  "industry": "Consumer",
+  "tags": [
+   "Warehouse Management Tech",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/stownest",
+  "curated": false
+ },
+ {
+  "name": "Novatr",
+  "slug": "novatr",
+  "website": "https://www.novatr.com",
+  "oneLiner": "Online cohort based courses for architects, engineers and designers…",
+  "teamSize": 180,
+  "industry": "Education",
+  "tags": [
+   "Education",
+   "eLearning"
+  ],
+  "hiring": false,
+  "batch": "Summer 2021",
+  "status": "Active",
+  "location": "Gurugram, HR, India; Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/novatr",
+  "curated": false
+ },
+ {
+  "name": "Apollo",
+  "slug": "apollo-3",
+  "website": "https://www.apollofirst.xyz",
+  "oneLiner": " Payments & Loyalty Infrastructure ",
+  "teamSize": 11,
+  "industry": "Fintech",
+  "tags": [
+   "DeFi",
+   "Fintech",
+   "Crypto / Web3"
+  ],
+  "hiring": true,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/apollo-3",
+  "curated": false
+ },
+ {
+  "name": "InferEdge",
+  "slug": "inferedge",
+  "website": "https://www.inferedge.com",
+  "oneLiner": "AI solutions for investment firms under a forward deployed model",
+  "teamSize": 20,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Finance",
+   "B2B",
+   "Enterprise Software",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/inferedge",
+  "curated": false
+ },
+ {
+  "name": "MySivi",
+  "slug": "mysivi",
+  "website": "https://www.mysivi.ai",
+  "oneLiner": "MySivi - AI English Speaking Practice App",
+  "teamSize": 10,
+  "industry": "Education",
+  "tags": [
+   "AI-Enhanced Learning",
+   "Education",
+   "eLearning",
+   "Consumer"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/mysivi",
+  "curated": false
+ },
+ {
+  "name": "Fieldproxy",
+  "slug": "fieldproxy",
+  "website": "http://fieldproxy.ai",
+  "oneLiner": "AI-native field service software built around how you work",
+  "teamSize": 15,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "Productivity",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Chennai, TN, India",
+  "ycUrl": "https://www.ycombinator.com/companies/fieldproxy",
+  "curated": false
+ },
+ {
+  "name": "RDash",
+  "slug": "rdash",
+  "website": "https://www.rdash.io",
+  "oneLiner": "AI Powered Construction Management Software",
+  "teamSize": 80,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "Construction",
+   "B2B",
+   "Architecture",
+   "Infrastructure"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Gurugram, HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/rdash",
+  "curated": false
+ },
+ {
+  "name": "National Finance Olympiad",
+  "slug": "national-finance-olympiad",
+  "website": "https://www.nationalfinanceolympiad.com",
+  "oneLiner": "The SAT of Financial Education in India.",
+  "teamSize": 12,
+  "industry": "Education",
+  "tags": [
+   "Finance",
+   "Edtech",
+   "Consumer Finance",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/national-finance-olympiad",
+  "curated": false
+ },
+ {
+  "name": "RedBrick AI",
+  "slug": "redbrick-ai",
+  "website": "https://redbrickai.com",
+  "oneLiner": "Rapid medical data annotation",
+  "teamSize": 13,
+  "industry": "B2B",
+  "tags": [
+   "AIOps",
+   "Machine Learning",
+   "Healthcare"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Claymont, DE, USA; MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/redbrick-ai",
+  "curated": false
+ },
+ {
+  "name": "RecordBook",
+  "slug": "recordbook",
+  "website": "https://play.google.com",
+  "oneLiner": "Airtable for 400 Million SMBs Globally",
+  "teamSize": 15,
+  "industry": "B2B",
+  "tags": [],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/recordbook",
+  "curated": false
+ },
+ {
+  "name": "SALT",
+  "slug": "salt",
+  "website": "https://salt.pe",
+  "oneLiner": "B2B Cross-Border Payment & Compliance Platform",
+  "teamSize": 14,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "SaaS",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/salt",
+  "curated": false
+ },
+ {
+  "name": "IMT Care",
+  "slug": "imt-care",
+  "website": "https://www.imt.care",
+  "oneLiner": "Disrupting Indian Insurance space by empowering distrubutors",
+  "teamSize": 23,
+  "industry": "Healthcare",
+  "tags": [
+   "Healthcare",
+   "Insurance",
+   "India"
+  ],
+  "hiring": true,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/imt-care",
+  "curated": false
+ },
+ {
+  "name": "SpadeWorks",
+  "slug": "spadeworks",
+  "website": "https://www.spadeworks.co",
+  "oneLiner": "AI agents that turn every call into revenue for trade businesses",
+  "teamSize": 13,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India",
+  "ycUrl": "https://www.ycombinator.com/companies/spadeworks",
+  "curated": false
+ },
+ {
+  "name": "Kaagaz",
+  "slug": "kaagaz",
+  "website": "https://kaagaz.app",
+  "oneLiner": "'Office' Suite for Mobile-first Businesses in India",
+  "teamSize": 11,
+  "industry": "Consumer",
+  "tags": [
+   "SaaS",
+   "India"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Gurugram, HR, India; New Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/kaagaz",
+  "curated": false
+ },
+ {
+  "name": "PayCrunch",
+  "slug": "paycrunch",
+  "website": "https://paycrunch.in",
+  "oneLiner": "Credit Card for college students based on UPI.",
+  "teamSize": 5,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Payments",
+   "India"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/paycrunch",
+  "curated": false
+ },
+ {
+  "name": "SaveIN",
+  "slug": "savein",
+  "website": "https://www.savein.money",
+  "oneLiner": "Making private healthcare in India accessible and affordable",
+  "teamSize": 60,
+  "industry": "Healthcare",
+  "tags": [
+   "Fintech",
+   "Marketplace",
+   "Healthcare"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/savein",
+  "curated": false
+ },
+ {
+  "name": "Material Depot",
+  "slug": "material-depot",
+  "website": "https://materialdepot.com",
+  "oneLiner": "India's Fastest Growing Home Decor destination for Floor & Wall Decor",
+  "teamSize": 50,
+  "industry": "Real Estate and Construction",
+  "tags": [
+   "Marketplace",
+   "Construction",
+   "Proptech"
+  ],
+  "hiring": true,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/material-depot",
+  "curated": false
+ },
+ {
+  "name": "Better Opinions",
+  "slug": "better-opinions",
+  "website": "https://betteropinions.in",
+  "oneLiner": "Prediction market of India",
+  "teamSize": 12,
+  "industry": "Consumer",
+  "tags": [
+   "Fintech",
+   "Consumer",
+   "B2B",
+   "Gaming"
+  ],
+  "hiring": false,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Gurugram, HR, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/better-opinions",
+  "curated": false
+ },
+ {
+  "name": "GoSats",
+  "slug": "gosats",
+  "website": "https://gosats.io",
+  "oneLiner": "GoSats helps you earn free bitcoin when you shop in India.",
+  "teamSize": 26,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "India",
+   "Investing",
+   "Consumer Finance"
+  ],
+  "hiring": true,
+  "batch": "Winter 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/gosats",
+  "curated": true
+ },
+ {
+  "name": "Clinikally",
+  "slug": "clinikally",
+  "website": "https://www.clinikally.com",
+  "oneLiner": "India's Telemedicine Platform & Online Pharmacy for Dermatology Care",
+  "teamSize": 125,
+  "industry": "Healthcare",
+  "tags": [
+   "Consumer Health Services",
+   "Telehealth",
+   "Consumer",
+   "Digital Health",
+   "E-commerce"
+  ],
+  "hiring": true,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Gurugram, HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/clinikally",
+  "curated": false
+ },
+ {
+  "name": "Coupl",
+  "slug": "coupl",
+  "website": "https://coupl.money",
+  "oneLiner": "Banking designed for Indian couples.",
+  "teamSize": 8,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Consumer"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Mumbai, MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/coupl",
+  "curated": false
+ },
+ {
+  "name": "Craze",
+  "slug": "craze",
+  "website": "https://www.craze.ai",
+  "oneLiner": "The AI video platform where creatives make something people watch",
+  "teamSize": 8,
+  "industry": "Consumer",
+  "tags": [
+   "Video",
+   "Media",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Mumbai, MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/craze",
+  "curated": false
+ },
+ {
+  "name": "EthosX",
+  "slug": "ethosx",
+  "website": "https://www.ethosx.finance",
+  "oneLiner": "The protocol for derivatives on blockchains",
+  "teamSize": 2,
+  "industry": "Fintech",
+  "tags": [
+   "DeFi",
+   "Fintech",
+   "Crypto / Web3",
+   "Consumer",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Claymont, DE, USA; Bengaluru, KA, India; Mumbai, MH, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/ethosx",
+  "curated": false
+ },
+ {
+  "name": "Raven",
+  "slug": "raven",
+  "website": "https://startraven.com",
+  "oneLiner": "AI Assistants for Manufacturing Operations",
+  "teamSize": 4,
+  "industry": "B2B",
+  "tags": [
+   "AI-Enhanced Learning",
+   "Manufacturing",
+   "AI",
+   "AI Assistant"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/raven",
+  "curated": false
+ },
+ {
+  "name": "Gullak Money",
+  "slug": "gullak-money",
+  "website": "https://gullak.money",
+  "oneLiner": "Gullak automates savings & invests these in gold",
+  "teamSize": 15,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Consumer"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/gullak-money",
+  "curated": false
+ },
+ {
+  "name": "Slidely AI",
+  "slug": "slidely-ai",
+  "website": "https://slidely.ai",
+  "oneLiner": "AI for professional PowerPoint presentations, available in PowerPoint",
+  "teamSize": 5,
+  "industry": "B2B",
+  "tags": [],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/slidely-ai",
+  "curated": false
+ },
+ {
+  "name": "100x",
+  "slug": "100x",
+  "website": "https://100x.bot",
+  "oneLiner": "Create, Share, and Monetize AI Agents",
+  "teamSize": 3,
+  "industry": "B2B",
+  "tags": [
+   "AI",
+   "AI Assistant"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/100x",
+  "curated": false
+ },
+ {
+  "name": "Peoplebox.ai",
+  "slug": "peoplebox",
+  "website": "https://www.peoplebox.ai",
+  "oneLiner": "AI talent platform to hire, manage, and grow your people ",
+  "teamSize": 75,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "B2B",
+   "Recruiting",
+   "HR Tech",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/peoplebox",
+  "curated": false
+ },
+ {
+  "name": "Maya Labs",
+  "slug": "maya-labs",
+  "website": "https://mayalabs.io",
+  "oneLiner": "Building self-programming machines",
+  "teamSize": 5,
+  "industry": "B2B",
+  "tags": [
+   "Generative AI",
+   "Robotic Process Automation",
+   "B2B",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/maya-labs",
+  "curated": false
+ },
+ {
+  "name": "CompUp",
+  "slug": "compup",
+  "website": "https://www.compup.io",
+  "oneLiner": "Building a compensation graph to help companies optimise people spend",
+  "teamSize": 35,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "Human Resources",
+   "B2B",
+   "HR Tech"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/compup",
+  "curated": false
+ },
+ {
+  "name": "PrimeVault",
+  "slug": "primevault",
+  "website": "https://www.primevault.com",
+  "oneLiner": "Infrastructure powering stablecoin and digital finance",
+  "teamSize": 11,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Crypto / Web3",
+   "Payments",
+   "B2B",
+   "Infrastructure"
+  ],
+  "hiring": true,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/primevault",
+  "curated": false
+ },
+ {
+  "name": "Sculpt",
+  "slug": "sculpt",
+  "website": null,
+  "oneLiner": "Process Optimization AI for Precision Manufacturing",
+  "teamSize": 2,
+  "industry": "B2B",
+  "tags": [
+   "B2B",
+   "Manufacturing",
+   "Enterprise"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Pune, MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/sculpt",
+  "curated": false
+ },
+ {
+  "name": "AlgoTest",
+  "slug": "algotest",
+  "website": "https://algotest.in",
+  "oneLiner": "Ecosystem for options trading in India",
+  "teamSize": 40,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "No-code"
+  ],
+  "hiring": true,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/algotest",
+  "curated": false
+ },
+ {
+  "name": "FlatX",
+  "slug": "flatx",
+  "website": "https://www.flatx.co",
+  "oneLiner": "AI-Powered Rental Platform for Urban Renters",
+  "teamSize": 2,
+  "industry": "Real Estate and Construction",
+  "tags": [
+   "Marketplace",
+   "Real Estate",
+   "Housing"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/flatx",
+  "curated": false
+ },
+ {
+  "name": "Landeed",
+  "slug": "landeed",
+  "website": "https://www.landeed.com",
+  "oneLiner": "Landeed is India’s digital infrastructure for property intelligence,…",
+  "teamSize": 35,
+  "industry": "Fintech",
+  "tags": [
+   "Documents",
+   "Fintech",
+   "Legal",
+   "Proptech",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India",
+  "ycUrl": "https://www.ycombinator.com/companies/landeed",
+  "curated": true
+ },
+ {
+  "name": "Cone",
+  "slug": "cone",
+  "website": "https://www.getcone.io",
+  "oneLiner": "Work operating system for professional service businesses",
+  "teamSize": 8,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "B2B",
+   "Workflow Automation"
+  ],
+  "hiring": false,
+  "batch": "Summer 2022",
+  "status": "Active",
+  "location": "Hyderabad, Telangana, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/cone",
+  "curated": false
+ },
+ {
+  "name": "DrDroid",
+  "slug": "drdroid",
+  "website": "https://drdroid.io",
+  "oneLiner": "Your best friend in production.",
+  "teamSize": 8,
+  "industry": "B2B",
+  "tags": [
+   "Developer Tools",
+   "SaaS",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Winter 2023",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/drdroid",
+  "curated": true
+ },
+ {
+  "name": "Floworks",
+  "slug": "floworks",
+  "website": "https://floworks.ai",
+  "oneLiner": "Hire the best AI Sales employees | AI SDR | AI RevOps | AI EA",
+  "teamSize": 20,
+  "industry": "B2B",
+  "tags": [
+   "Generative AI",
+   "Productivity",
+   "Sales",
+   "AI",
+   "AI Assistant"
+  ],
+  "hiring": false,
+  "batch": "Winter 2023",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/floworks",
+  "curated": false
+ },
+ {
+  "name": "ShortLoop",
+  "slug": "shortloop",
+  "website": "https://shortloop.dev",
+  "oneLiner": "Phone AI that Captures Every Dealership Revenue Opportunity",
+  "teamSize": 8,
+  "industry": "B2B",
+  "tags": [
+   "Generative AI",
+   "B2B",
+   "AI",
+   "Automotive"
+  ],
+  "hiring": true,
+  "batch": "Winter 2023",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/shortloop",
+  "curated": false
+ },
+ {
+  "name": "ClickPe",
+  "slug": "clickpe",
+  "website": "https://clickpe.ai",
+  "oneLiner": "Finance on a Click",
+  "teamSize": 2,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Marketplace",
+   "B2B"
+  ],
+  "hiring": true,
+  "batch": "Winter 2023",
+  "status": "Active",
+  "location": "Surat, GJ, India",
+  "ycUrl": "https://www.ycombinator.com/companies/clickpe",
+  "curated": false
+ },
+ {
+  "name": "SuperKalam",
+  "slug": "superkalam",
+  "website": "https://superkalam.com",
+  "oneLiner": "AI-Powered Super Mentor for Test Prep",
+  "teamSize": 20,
+  "industry": "Education",
+  "tags": [
+   "AI-Enhanced Learning",
+   "Education",
+   "Edtech",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Winter 2023",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/superkalam",
+  "curated": true
+ },
+ {
+  "name": "Clueso",
+  "slug": "clueso",
+  "website": "https://clueso.io",
+  "oneLiner": "Create beautiful videos & docs for any product or process in minutes",
+  "teamSize": 25,
+  "industry": "B2B",
+  "tags": [
+   "Generative AI",
+   "SaaS",
+   "B2B",
+   "Customer Success",
+   "Enterprise"
+  ],
+  "hiring": false,
+  "batch": "Winter 2023",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/clueso",
+  "curated": true
+ },
+ {
+  "name": "Retape",
+  "slug": "retape",
+  "website": "https://www.retape.ai",
+  "oneLiner": "AI Operating System for Debt Settlement",
+  "teamSize": 3,
+  "industry": "B2B",
+  "tags": [
+   "Generative AI",
+   "SaaS",
+   "Finance",
+   "B2B"
+  ],
+  "hiring": false,
+  "batch": "Winter 2023",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/retape",
+  "curated": false
+ },
+ {
+  "name": "SuperAPI",
+  "slug": "superapi",
+  "website": "https://trysuperapi.com",
+  "oneLiner": "Programmable API gateway that makes APIs cacheable",
+  "teamSize": 2,
+  "industry": "B2B",
+  "tags": [
+   "Developer Tools",
+   "API"
+  ],
+  "hiring": false,
+  "batch": "Winter 2023",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/superapi",
+  "curated": false
+ },
+ {
+  "name": "CORE",
+  "slug": "heysol",
+  "website": "https://getcore.me",
+  "oneLiner": "Your AI butler that understands you really well and proactively acts…",
+  "teamSize": 3,
+  "industry": "B2B",
+  "tags": [
+   "Developer Tools",
+   "Generative AI",
+   "SaaS",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Summer 2023",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/heysol",
+  "curated": false
+ },
+ {
+  "name": "Yenmo",
+  "slug": "yenmo",
+  "website": "https://yenmo.in",
+  "oneLiner": "Loans against mutual funds and shares from 9.89% p.a",
+  "teamSize": 5,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Lending",
+   "Consumer Finance"
+  ],
+  "hiring": false,
+  "batch": "Winter 2024",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/yenmo",
+  "curated": false
+ },
+ {
+  "name": "Infinity",
+  "slug": "infinity",
+  "website": "https://www.infinityapp.in",
+  "oneLiner": "Business banking for cross-border SMBs & Startups",
+  "teamSize": 15,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Payments",
+   "B2B",
+   "Investing",
+   "International"
+  ],
+  "hiring": true,
+  "batch": "Winter 2024",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/infinity",
+  "curated": true
+ },
+ {
+  "name": "Solari AI",
+  "slug": "solari-ai",
+  "website": "https://www.usesolari.ai",
+  "oneLiner": "Gives non-technical team members agents that work right out of the box",
+  "teamSize": 1,
+  "industry": "B2B",
+  "tags": [
+   "Workflow Automation",
+   "Team Collaboration",
+   "Chatbots",
+   "No-code",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Winter 2024",
+  "status": "Active",
+  "location": "Mumbai, MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/solari-ai",
+  "curated": false
+ },
+ {
+  "name": "xPay",
+  "slug": "xpay",
+  "website": "https://www.xpaycheckout.com",
+  "oneLiner": "International Billing Ops, Sales Tax and Payments for SaaS businesses",
+  "teamSize": 3,
+  "industry": "Fintech",
+  "tags": [],
+  "hiring": true,
+  "batch": "Winter 2024",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/xpay",
+  "curated": false
+ },
+ {
+  "name": "Paasa",
+  "slug": "paasa",
+  "website": "https://paasa.com",
+  "oneLiner": "Invest in Global Stocks, ETFs, and Strategies from India",
+  "teamSize": 14,
+  "industry": "Fintech",
+  "tags": [
+   "Fintech",
+   "Consumer",
+   "Investing",
+   "Emerging Markets"
+  ],
+  "hiring": false,
+  "batch": "Summer 2024",
+  "status": "Active",
+  "location": "Gurugram, HR, India",
+  "ycUrl": "https://www.ycombinator.com/companies/paasa",
+  "curated": true
+ },
+ {
+  "name": "SureBright",
+  "slug": "surebright",
+  "website": "https://surebright.com",
+  "oneLiner": "Apple Care-like warranty program for every retailer ",
+  "teamSize": 35,
+  "industry": "B2B",
+  "tags": [
+   "E-commerce",
+   "Insurance",
+   "Retail",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Summer 2024",
+  "status": "Active",
+  "location": "New Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/surebright",
+  "curated": false
+ },
+ {
+  "name": "Rowboat Labs",
+  "slug": "rowboat-labs",
+  "website": "https://www.rowboatlabs.com",
+  "oneLiner": "Open-source AI coworker with memory ",
+  "teamSize": 3,
+  "industry": "Consumer",
+  "tags": [
+   "Productivity",
+   "Open Source",
+   "AI Assistant"
+  ],
+  "hiring": false,
+  "batch": "Summer 2024",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/rowboat-labs",
+  "curated": true
+ },
+ {
+  "name": "Optifye.ai",
+  "slug": "optifye-ai",
+  "website": "https://www.optifye.ai",
+  "oneLiner": "AI cameras for workforce monitoring ",
+  "teamSize": 12,
+  "industry": "B2B",
+  "tags": [
+   "Hard Tech",
+   "Computer Vision",
+   "Manufacturing"
+  ],
+  "hiring": true,
+  "batch": "Winter 2025",
+  "status": "Active",
+  "location": "New Delhi, DL, India",
+  "ycUrl": "https://www.ycombinator.com/companies/optifye-ai",
+  "curated": true
+ },
+ {
+  "name": "Frekil",
+  "slug": "frekil",
+  "website": "https://www.frekil.com",
+  "oneLiner": "RWE Generation in minutes",
+  "teamSize": 2,
+  "industry": "Healthcare",
+  "tags": [
+   "Health Tech",
+   "B2B",
+   "Biotech",
+   "Healthcare",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Spring 2025",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/frekil",
+  "curated": false
+ },
+ {
+  "name": "Aravolta",
+  "slug": "aravolta",
+  "website": "https://www.aravolta.com",
+  "oneLiner": "Software to monitor, control, and optimize data centers.",
+  "teamSize": 4,
+  "industry": "B2B",
+  "tags": [
+   "Enterprise Software",
+   "Cloud Computing",
+   "Monitoring"
+  ],
+  "hiring": true,
+  "batch": "Spring 2025",
+  "status": "Active",
+  "location": "Indianapolis, IN, USA",
+  "ycUrl": "https://www.ycombinator.com/companies/aravolta",
+  "curated": false
+ },
+ {
+  "name": "Bolna AI",
+  "slug": "bolna-ai",
+  "website": "https://bolna.ai",
+  "oneLiner": "Voice AI to enable India's next billion",
+  "teamSize": 21,
+  "industry": "B2B",
+  "tags": [
+   "B2B",
+   "Infrastructure",
+   "AI",
+   "Conversational AI"
+  ],
+  "hiring": true,
+  "batch": "Fall 2025",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/bolna-ai",
+  "curated": true
+ },
+ {
+  "name": "Redapto",
+  "slug": "redapto",
+  "website": "https://www.redapto.com",
+  "oneLiner": "Intelligence that moves the world",
+  "teamSize": 7,
+  "industry": "B2B",
+  "tags": [
+   "B2B",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Fall 2025",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/redapto",
+  "curated": false
+ },
+ {
+  "name": "Efficient Computation Inc.",
+  "slug": "efficient-computation-inc",
+  "website": "https://ecomp.so",
+  "oneLiner": "building principled reinforcement learning environments",
+  "teamSize": 4,
+  "industry": "B2B",
+  "tags": [
+   "Genetic Engineering",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Fall 2025",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/efficient-computation-inc",
+  "curated": false
+ },
+ {
+  "name": "RamAIn",
+  "slug": "ramain",
+  "website": "https://ramain.ai",
+  "oneLiner": "RamAIn - AI Employees with a computer to perform business tasks just…",
+  "teamSize": 7,
+  "industry": "B2B",
+  "tags": [
+   "Robotic Process Automation",
+   "Automation",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Winter 2026",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/ramain",
+  "curated": false
+ },
+ {
+  "name": "Cardboard",
+  "slug": "cardboard",
+  "website": "https://cardboard.ai",
+  "oneLiner": "AI video editor (raw footage into finished videos)",
+  "teamSize": 8,
+  "industry": "B2B",
+  "tags": [],
+  "hiring": true,
+  "batch": "Winter 2026",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/cardboard",
+  "curated": false
+ },
+ {
+  "name": "Ressl AI",
+  "slug": "ressl-ai",
+  "website": "https://ressl.ai",
+  "oneLiner": "Train, eval and build autonomous agents",
+  "teamSize": 3,
+  "industry": "B2B",
+  "tags": [
+   "B2B",
+   "Operations",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Winter 2026",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/ressl-ai",
+  "curated": false
+ },
+ {
+  "name": "Lab0",
+  "slug": "lab0",
+  "website": "https://lab0.ai",
+  "oneLiner": "Agent harness for ERP implementations",
+  "teamSize": 10,
+  "industry": "B2B",
+  "tags": [
+   "SaaS",
+   "B2B",
+   "Enterprise",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Spring 2026",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/lab0",
+  "curated": false
+ },
+ {
+  "name": "Result",
+  "slug": "result",
+  "website": "https://result.dev",
+  "oneLiner": "Where new internet entrepreneurs build and run their companies",
+  "teamSize": 2,
+  "industry": "Consumer",
+  "tags": [],
+  "hiring": false,
+  "batch": "Spring 2026",
+  "status": "Active",
+  "location": "Mumbai, MH, India",
+  "ycUrl": "https://www.ycombinator.com/companies/result",
+  "curated": false
+ },
+ {
+  "name": "Waybill",
+  "slug": "waybill",
+  "website": "https://www.waybill.to",
+  "oneLiner": "Agentic procurement & inventory for deep tech teams.",
+  "teamSize": 3,
+  "industry": "B2B",
+  "tags": [
+   "Logistics",
+   "Procurement",
+   "AI"
+  ],
+  "hiring": false,
+  "batch": "Summer 2026",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/waybill",
+  "curated": false
+ },
+ {
+  "name": "Adalat AI",
+  "slug": "adalat-ai",
+  "website": "https://adalat.ai",
+  "oneLiner": "AI OS transforming courts, accelerating justice",
+  "teamSize": 80,
+  "industry": "Government",
+  "tags": [
+   "GovTech",
+   "Nonprofit",
+   "Legal",
+   "NLP",
+   "AI"
+  ],
+  "hiring": true,
+  "batch": "Fall 2026",
+  "status": "Active",
+  "location": "Bengaluru, KA, India; Remote",
+  "ycUrl": "https://www.ycombinator.com/companies/adalat-ai",
+  "curated": true
+ },
+ {
+  "name": "Kailash Labs",
+  "slug": "kailash-labs",
+  "website": "https://www.kailashlabs.com",
+  "oneLiner": "A factory for small and specialized video reasoning models",
+  "teamSize": 2,
+  "industry": "B2B",
+  "tags": [
+   "Deep Learning",
+   "Edge Computing Semiconductors"
+  ],
+  "hiring": false,
+  "batch": "Fall 2026",
+  "status": "Active",
+  "location": "Bengaluru, KA, India",
+  "ycUrl": "https://www.ycombinator.com/companies/kailash-labs",
+  "curated": false
+ }
+]

@@ -1,0 +1,2608 @@
+{
+  "generatedAt": "2026-12-05T18:03:45.080Z",
+  "sources": [
+    "data/curated.json",
+    "https://raw.githubusercontent.com/yc-oss/api/main/companies/all.json"
+  ],
+  "companies": [
+    {
+      "id": "razorpay",
+      "name": "Razorpay",
+      "website": "https://razorpay.com",
+      "domain": "razorpay.com",
+      "oneLiner": "India's only full-stack financial solutions company for businesses.",
+      "description": "The journey of building Razorpay started in 2014, when Harshil Mathur (CEO & Co-Founder) and Shashank Kumar (MD & Co-Founder) witnessed the dismal state of the online payments industry in India then and understood that they have a larger and more important issue to solve. And That was democratizing online payments for Indian businesses, particularly the underserved market, Startups and SMEs. Over the last 9 years, Razorpay has evolved from a single-product company to a multi-product company, from an online payment gateway to India’s only full-stack financial solutions company, offering payment",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "payments",
+        "banking-infra",
+        "b2b",
+        "api"
+      ],
+      "city": "Bengaluru",
+      "founded": 2014,
+      "stage": "Growth",
+      "teamSize": 2700,
+      "hiring": true,
+      "ycBatch": "Winter 2015",
+      "ycUrl": "https://www.ycombinator.com/companies/razorpay",
+      "why": "Payments infra used by a huge share of Indian internet businesses; deep engineering problems (scale, reliability, UPI) and a strong intern-to-hire track.",
+      "sources": [
+        "https://www.ycombinator.com/companies/razorpay"
+      ]
+    },
+    {
+      "id": "zepto",
+      "name": "Zepto",
+      "website": "https://www.zeptonow.com",
+      "domain": "zeptonow.com",
+      "oneLiner": "10-Minute Grocery Delivery in India",
+      "description": "We deliver groceries in 10 minutes through a network of optimized micro-warehouses or 'dark stores' that we build across cities in India. We're currently doing hundreds of millions of dollars in annual sales with best-in-class unit economics - come join us!",
+      "sector": "Quick commerce",
+      "tags": [
+        "consumer",
+        "quick-commerce",
+        "logistics",
+        "ecommerce"
+      ],
+      "city": "Mumbai",
+      "founded": 2020,
+      "stage": "Growth",
+      "teamSize": 1300,
+      "hiring": false,
+      "ycBatch": "Winter 2021",
+      "ycUrl": "https://www.ycombinator.com/companies/zepto",
+      "why": "One of the fastest-moving consumer companies in India; real-time logistics, dark-store ops and growth problems with very young founders.",
+      "sources": [
+        "https://www.ycombinator.com/companies/zepto"
+      ]
+    },
+    {
+      "id": "cashfree",
+      "name": "Cashfree Payments",
+      "website": "https://www.cashfree.com",
+      "domain": "cashfree.com",
+      "oneLiner": "Next-gen digital payments provider for India.",
+      "description": "Cashfree is a next-generation payments company for Indian businesses. Cashfree helps 50,000+ businesses collect and send money with solutions such as an easy to integrate payment gateway that supports instant settlements & refunds; Payouts - an API banking platform for bulk disbursals; a split payment solution for marketplaces; a Bank Account Verification API; a dedicated UPI stack for businesses and Auto Collect - a virtual account solution to match inbound payments to customers. It counts Xiaomi, Nykaa, Zomato, Zoomcar, Cred, Swiggy, Shell, Zepto, Dunzo as well as donation platforms like Ket",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "payments",
+        "banking-infra",
+        "b2b",
+        "api"
+      ],
+      "city": "Bengaluru",
+      "founded": 2015,
+      "stage": "Growth",
+      "teamSize": 200,
+      "hiring": true,
+      "ycBatch": "Summer 2017",
+      "ycUrl": "https://www.ycombinator.com/companies/cashfree-payments",
+      "why": "Profitable payments infra company that is still hiring engineers; API-first product with a developer audience.",
+      "sources": [
+        "https://www.ycombinator.com/companies/cashfree-payments"
+      ]
+    },
+    {
+      "id": "khatabook",
+      "name": "Khatabook",
+      "website": "https://khatabook.com",
+      "domain": "khatabook.com",
+      "oneLiner": "Manage your ledgers and avail Financial Services like Lending on your…",
+      "description": "Replace your traditional ledgers with new digital Khatabook and Avail financial services like Lending for your business. Business owners can use the app to record credit (Jama) and debit (Udhar) transactions for their trusted customers. It is 100% Free, Safe, and Secure for all types of businesses to maintain their customers'​ accounts.",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "smb",
+        "consumer",
+        "lending"
+      ],
+      "city": "Bengaluru",
+      "founded": 2019,
+      "stage": "Growth",
+      "teamSize": 350,
+      "hiring": false,
+      "ycBatch": "Summer 2018",
+      "ycUrl": "https://www.ycombinator.com/companies/khatabook",
+      "why": "Builds for India's small merchants; mobile-first product at Bharat scale.",
+      "sources": [
+        "https://www.ycombinator.com/companies/khatabook"
+      ]
+    },
+    {
+      "id": "okcredit",
+      "name": "OkCredit",
+      "website": "https://www.okcredit.in",
+      "domain": "okcredit.in",
+      "oneLiner": "Simple and secure bookkeeping for Indian businesses.",
+      "description": "Today, over 50 million SMBs issue informal credit in India, This is a hugely manual process which they spend hours tracking, reconciling, and collecting! The 50M SMBs in India account for 40% of the nation’s GDP. As much as 60% of their sales happen on credit. That’s ~24% of the country’s GDP (500B$) lying on paper! OKCREDIT as a company came into existence to start solving the most important problem of credit recovery in MSMEs. We as first movers developed a bookkeeping app that would help any merchant sitting at the remotest corner of the country with internet connectivity to record his tran",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "smb",
+        "payments"
+      ],
+      "city": "Bengaluru",
+      "founded": 2017,
+      "stage": "Growth",
+      "teamSize": 70,
+      "hiring": false,
+      "ycBatch": "Summer 2018",
+      "ycUrl": "https://www.ycombinator.com/companies/okcredit",
+      "why": "Digital credit ledger for small businesses; lean team where an intern's work ships to millions of merchants.",
+      "sources": [
+        "https://www.ycombinator.com/companies/okcredit"
+      ]
+    },
+    {
+      "id": "vahan",
+      "name": "Vahan",
+      "website": "https://vahan.ai",
+      "domain": "vahan.ai",
+      "oneLiner": "AI recruiter for India's massive blue-collar workforce",
+      "description": "",
+      "sector": "AI / Hiring",
+      "tags": [
+        "ai",
+        "recruiting",
+        "hr-tech",
+        "voice-ai",
+        "social-impact"
+      ],
+      "city": "Bengaluru",
+      "founded": 2016,
+      "stage": "Growth",
+      "teamSize": 85,
+      "hiring": true,
+      "ycBatch": "Summer 2019",
+      "ycUrl": "https://www.ycombinator.com/companies/vahan",
+      "why": "AI recruiter for India's blue-collar workforce; close to Proofr's own hiring space and actively hiring.",
+      "sources": [
+        "https://www.ycombinator.com/companies/vahan"
+      ]
+    },
+    {
+      "id": "writesonic",
+      "name": "Writesonic",
+      "website": "https://writesonic.com",
+      "domain": "writesonic.com",
+      "oneLiner": "Track & Boost Your Brand’s Visibility in AI Search",
+      "description": "Writesonic is the GEO (Generative Engine Optimization) platform that tracks your AI visibility across ChatGPT, Gemini, and 10+ AI search platforms. Then helps you take precise actions to boost visibility—create new content, refresh existing pages, or reach out to sites that mention competitors but not you. Track, Act, and Win AI search from one platform. 15,000+ five-star reviews across G2, Trustpilot, and Capterra.",
+      "sector": "Generative AI",
+      "tags": [
+        "ai",
+        "genai",
+        "saas",
+        "b2b",
+        "marketing"
+      ],
+      "city": "New Delhi",
+      "founded": 2021,
+      "stage": "Early",
+      "teamSize": 35,
+      "hiring": false,
+      "ycBatch": "Summer 2021",
+      "ycUrl": "https://www.ycombinator.com/companies/writesonic",
+      "why": "Small, product-led GenAI SaaS team selling globally from Delhi; strong fit for anyone into LLM products.",
+      "sources": [
+        "https://www.ycombinator.com/companies/writesonic"
+      ]
+    },
+    {
+      "id": "fampay",
+      "name": "FamPay",
+      "website": "https://fampay.in",
+      "domain": "fampay.in",
+      "oneLiner": "India’s first neobank for teenagers",
+      "description": "With FamPay, minors can do UPI, P2P and card payments without the need to set up a bank account. FamPay allows parents to send money to their kids below the age of 18, which they can spend securely any time, anywhere, under parent’s supervision. FamPay aims at making payments smooth and fun for children.",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "payments",
+        "consumer"
+      ],
+      "city": "Bengaluru",
+      "founded": 2019,
+      "stage": "Early",
+      "teamSize": 24,
+      "hiring": true,
+      "ycBatch": "Summer 2019",
+      "ycUrl": "https://www.ycombinator.com/companies/fampay",
+      "why": "Consumer fintech for teenagers with a design-heavy, Gen-Z product culture.",
+      "sources": [
+        "https://www.ycombinator.com/companies/fampay"
+      ]
+    },
+    {
+      "id": "leena-ai",
+      "name": "Leena AI",
+      "website": "https://www.leena.ai",
+      "domain": "leena.ai",
+      "oneLiner": "We at Leena AI build a virtual assistant that answers employee's…",
+      "description": "HR/IT/Finance professionals spend 50% of their time answering employees' questions and tickets. It’s even worse on the employee side, they have to wait for a long time for simple answers. We are live with 500 customers like Coca-Cola, Sony, Puma, Vodafone, Nestle, P&G, Airbnb, etc. We have raised over $40M from top VCs like Bessemer, Greycroft, Elad Gil, etc. Leena AI consumes company’s enterprise knowledge & starts answering all employee questions just like a human would. It can even answer complex personalized questions like Why is my salary less this month? Employees can access Leena AI fro",
+      "sector": "Enterprise AI",
+      "tags": [
+        "ai",
+        "genai",
+        "enterprise",
+        "hr-tech",
+        "saas"
+      ],
+      "city": "New Delhi",
+      "founded": 2018,
+      "stage": "Growth",
+      "teamSize": 500,
+      "hiring": true,
+      "ycBatch": "Summer 2018",
+      "ycUrl": "https://www.ycombinator.com/companies/leena-ai",
+      "why": "Enterprise AI agents for HR/IT with a large India engineering team; hiring.",
+      "sources": [
+        "https://www.ycombinator.com/companies/leena-ai"
+      ]
+    },
+    {
+      "id": "inito",
+      "name": "Inito",
+      "website": "https://www.inito.com",
+      "domain": "inito.com",
+      "oneLiner": "Enabling better self care with at-home hormone tracking.",
+      "description": "",
+      "sector": "Healthtech",
+      "tags": [
+        "healthtech",
+        "hardware",
+        "consumer",
+        "computer-vision"
+      ],
+      "city": "Bengaluru",
+      "founded": 2016,
+      "stage": "Early",
+      "teamSize": 100,
+      "hiring": true,
+      "ycBatch": "Winter 2019",
+      "ycUrl": "https://www.ycombinator.com/companies/inito",
+      "why": "Rare Indian consumer hardware + biotech company (at-home fertility monitor); hiring.",
+      "sources": [
+        "https://www.ycombinator.com/companies/inito"
+      ]
+    },
+    {
+      "id": "adalat-ai",
+      "name": "Adalat AI",
+      "website": "https://adalat.ai",
+      "domain": "adalat.ai",
+      "oneLiner": "AI OS transforming courts, accelerating justice",
+      "description": "",
+      "sector": "Legal AI",
+      "tags": [
+        "ai",
+        "nlp",
+        "voice-ai",
+        "legal",
+        "govtech",
+        "social-impact"
+      ],
+      "city": "Bengaluru",
+      "founded": 2023,
+      "stage": "Early",
+      "teamSize": 80,
+      "hiring": true,
+      "ycBatch": "Fall 2026",
+      "ycUrl": "https://www.ycombinator.com/companies/adalat-ai",
+      "why": "AI for Indian courts (speech, transcription, Indic NLP); public-impact mission with real ML work and open roles.",
+      "sources": [
+        "https://www.ycombinator.com/companies/adalat-ai"
+      ]
+    },
+    {
+      "id": "bolna",
+      "name": "Bolna",
+      "website": "https://bolna.ai",
+      "domain": "bolna.ai",
+      "oneLiner": "Voice AI to enable India's next billion",
+      "description": "Bolna handles the complexity of voice infra, so enterprises can automate calls faster, better, and cheaper, at scale Bolna is a Voice AI Orchestration platform purpose-built for Indian enterprises. Businesses in India run tens of thousands of calls every day - across sales, support, collections, recruitment, and more. Bolna gives them the power to build and deploy Voice AI Agents directly from their transcripts and FAQs, so they can start automating calls immediately. With Bolna, enterprises get: 1. Full control over agent intelligence, tone, and workflows 2. Cost efficiency at scale with smar",
+      "sector": "Voice AI",
+      "tags": [
+        "ai",
+        "voice-ai",
+        "devtools",
+        "b2b",
+        "api"
+      ],
+      "city": "Bengaluru",
+      "founded": 2024,
+      "stage": "Early",
+      "teamSize": 21,
+      "hiring": true,
+      "ycBatch": "Fall 2025",
+      "ycUrl": "https://www.ycombinator.com/companies/bolna-ai",
+      "why": "Voice-AI orchestration for Indian languages; tiny team building core infra.",
+      "sources": [
+        "https://www.ycombinator.com/companies/bolna-ai"
+      ]
+    },
+    {
+      "id": "clueso",
+      "name": "Clueso",
+      "website": "https://clueso.io",
+      "domain": "clueso.io",
+      "oneLiner": "Create beautiful videos & docs for any product or process in minutes",
+      "description": "Clueso is the fastest and easiest way for companies to generate high-quality instructional videos and documentation, ideal for customer education/onboarding and employee training. Our AI transforms simple screen-recordings into studio-quality videos and step-by-step documentation in minutes.",
+      "sector": "Generative AI",
+      "tags": [
+        "ai",
+        "genai",
+        "saas",
+        "b2b"
+      ],
+      "city": "Bengaluru",
+      "founded": 2023,
+      "stage": "Early",
+      "teamSize": 25,
+      "hiring": false,
+      "ycBatch": "Winter 2023",
+      "ycUrl": "https://www.ycombinator.com/companies/clueso",
+      "why": "Young IIT Madras founding team shipping a GenAI video/docs product to global customers.",
+      "sources": [
+        "https://www.ycombinator.com/companies/clueso"
+      ]
+    },
+    {
+      "id": "superkalam",
+      "name": "SuperKalam",
+      "website": "https://superkalam.com",
+      "domain": "superkalam.com",
+      "oneLiner": "AI-Powered Super Mentor for Test Prep",
+      "description": "Every student deserve personal attention. With AI, we can infinitely scale personalised learning experience at scale to every student. That's what we are building at SuperKalam.",
+      "sector": "Edtech",
+      "tags": [
+        "edtech",
+        "ai",
+        "consumer"
+      ],
+      "city": "Bengaluru",
+      "founded": 2023,
+      "stage": "Early",
+      "teamSize": 20,
+      "hiring": true,
+      "ycBatch": "Winter 2023",
+      "ycUrl": "https://www.ycombinator.com/companies/superkalam",
+      "why": "AI mentor for UPSC prep, founded by ex-Unacademy and ex-Razorpay people; lists internships right now.",
+      "sources": [
+        "https://www.ycombinator.com/companies/superkalam"
+      ]
+    },
+    {
+      "id": "drdroid",
+      "name": "DrDroid",
+      "website": "https://drdroid.io",
+      "domain": "drdroid.io",
+      "oneLiner": "Your best friend in production.",
+      "description": "DrDroid is building AI Agents for Platform & Infrastructure teams. We help engineering teams fix issues faster and reduce escalations during on-call—automating triage, debugging, and remediation. We’re also the team behind several open-source projects: 🔹 Playbooks – A runbook automation platform 🔹 Kenobi – An event analytics platform for debugging data pipelines Join us in redefining how teams run operations in the post-GPT world.",
+      "sector": "Developer tools",
+      "tags": [
+        "devtools",
+        "ai",
+        "saas",
+        "b2b"
+      ],
+      "city": "Bengaluru",
+      "founded": 2022,
+      "stage": "Early",
+      "teamSize": 8,
+      "hiring": false,
+      "ycBatch": "Winter 2023",
+      "ycUrl": "https://www.ycombinator.com/companies/drdroid",
+      "why": "AI agents for on-call and infra teams; small team where you work on real developer tooling.",
+      "sources": [
+        "https://www.ycombinator.com/companies/drdroid"
+      ]
+    },
+    {
+      "id": "codingal",
+      "name": "Codingal",
+      "website": "https://www.codingal.com",
+      "domain": "codingal.com",
+      "oneLiner": "Leading online after-school for kids & teens to learn AI & coding",
+      "description": "Codingal (www.codingal.com) is the global leader in online AI and coding education for kids and teens (Grades 1-12). Our mission is to help students fall in love with AI & coding and become creators of the future - entrepreneurs, engineers, and scientists by providing high-quality, accessible, and personalized computer science education. In many countries, top technical universities exist, but there’s a significant gap in K-12 programming education. Parents want their kids to start learning programming early, and that’s why they choose Codingal. We offer live, interactive classes with expert i",
+      "sector": "Edtech",
+      "tags": [
+        "edtech",
+        "consumer"
+      ],
+      "city": "Bengaluru",
+      "founded": 2020,
+      "stage": "Early",
+      "teamSize": 100,
+      "hiring": true,
+      "ycBatch": "Winter 2021",
+      "ycUrl": "https://www.ycombinator.com/companies/codingal",
+      "why": "Coding education for kids, founded by a HackerEarth co-founder; hiring.",
+      "sources": [
+        "https://www.ycombinator.com/companies/codingal"
+      ]
+    },
+    {
+      "id": "groww",
+      "name": "Groww",
+      "website": "https://groww.in",
+      "domain": "groww.in",
+      "oneLiner": "Making financial services simple, transparent and delightful. ",
+      "description": "Groww aims to empower people in India by making financial services simple, transparent and delightful. By leveraging technology, we build reliable and accessible financial services. Groww is India's largest stock broker (in terms of active NSE clients) and the largest distributor of mutual fund SIPs.",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "investing",
+        "consumer"
+      ],
+      "city": "Bengaluru",
+      "founded": 2016,
+      "stage": "Public",
+      "teamSize": 1050,
+      "hiring": true,
+      "ycBatch": "Winter 2018",
+      "ycUrl": "https://www.ycombinator.com/companies/groww",
+      "why": "Ex-Flipkart founders who built India's largest broker; strong engineering culture and scale.",
+      "sources": [
+        "https://www.ycombinator.com/companies/groww",
+        "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+      ]
+    },
+    {
+      "id": "meesho",
+      "name": "Meesho",
+      "website": "http://www.meesho.com",
+      "domain": "meesho.com",
+      "oneLiner": "Democratizing internet commerce for everyone in India",
+      "description": "Meesho is India’s only true online marketplace, altering the status quo to make e-commerce inclusive and accessible for the next billion users. With a vision to enable 100 million small businesses, including individual entrepreneurs, to succeed online, Meesho is democratising internet commerce and bringing a range of products and new customers online. The Meesho marketplace provides sellers access to millions of customers, selections from over 30 categories, pan-India logistics, payment services and customer support capabilities to efficiently run their businesses.",
+      "sector": "E-commerce",
+      "tags": [
+        "ecommerce",
+        "consumer",
+        "smb"
+      ],
+      "city": "Bengaluru",
+      "founded": 2015,
+      "stage": "Public",
+      "teamSize": 1450,
+      "hiring": true,
+      "ycBatch": "Summer 2016",
+      "ycUrl": "https://www.ycombinator.com/companies/meesho",
+      "why": "E-commerce for the next billion users; huge-scale data and ML problems.",
+      "sources": [
+        "https://www.ycombinator.com/companies/meesho"
+      ]
+    },
+    {
+      "id": "decentro",
+      "name": "Decentro",
+      "website": "https://decentro.tech",
+      "domain": "decentro.tech",
+      "oneLiner": "API Platform for Banking Integrations (Plaid for India and APAC)",
+      "description": "Almost every company that has to integrate with the legacy financial institutions, faces several challenges when it comes to the product cycle. Not only are the APIs and documentations less available, but they are also old school and ridden with errors and loopholes. On top of that, the lack of a single point of contact from the underlying institutions, makes the already long integration cycle of 5 months feel like a temple run between different departments. And since those services break and update over time, you can imagine the nightmare in terms of coordination between the tech teams. We ar",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "banking-infra",
+        "api",
+        "b2b"
+      ],
+      "city": "Bengaluru",
+      "founded": 2020,
+      "stage": "Early",
+      "teamSize": 60,
+      "hiring": false,
+      "ycBatch": "Summer 2020",
+      "ycUrl": "https://www.ycombinator.com/companies/decentro",
+      "why": "Banking APIs for developers; good place to learn fintech infrastructure end to end.",
+      "sources": [
+        "https://www.ycombinator.com/companies/decentro"
+      ]
+    },
+    {
+      "id": "weekday",
+      "name": "Weekday",
+      "website": "https://weekday.works",
+      "domain": "weekday.works",
+      "oneLiner": "AI recruiter that runs outbound sourcing campaigns to find top talent",
+      "description": "At Weekday, we have built the most accurate database of talent (250mn+ people in US & India with contact data), we run outbound campaigns to identify top talent for any role you might be hiring for. We generate the highest response rates (30-40%) on our campaigns making sourcing talent as easy as making a job posting",
+      "sector": "Recruiting",
+      "tags": [
+        "recruiting",
+        "hr-tech",
+        "b2b",
+        "ai",
+        "data"
+      ],
+      "city": "Bengaluru",
+      "founded": 2021,
+      "stage": "Early",
+      "teamSize": 38,
+      "hiring": true,
+      "ycBatch": "Winter 2021",
+      "ycUrl": "https://www.ycombinator.com/companies/weekday",
+      "why": "Talent-data and outbound recruiting company — the same problem space as this tool; hiring a Founder's Office role.",
+      "sources": [
+        "https://www.ycombinator.com/companies/weekday"
+      ]
+    },
+    {
+      "id": "rowboat",
+      "name": "Rowboat Labs",
+      "website": "https://www.rowboatlabs.com",
+      "domain": "rowboatlabs.com",
+      "oneLiner": "Open-source AI coworker with memory ",
+      "description": "Rowboat is an AI coworker for everyday work - email, meetings, projects, and people. It builds a local knowledge graph from your work and uses it to draft emails, prep meetings, track projects, and get work done on your own computer. It comes with batteries included - meeting note capture, in-app browsing, search, and app integrations - plus MCP support for custom tools.",
+      "sector": "AI agents",
+      "tags": [
+        "ai",
+        "genai",
+        "open-source",
+        "devtools"
+      ],
+      "city": "Bengaluru",
+      "founded": 2024,
+      "stage": "Early",
+      "teamSize": 3,
+      "hiring": false,
+      "ycBatch": "Summer 2024",
+      "ycUrl": "https://www.ycombinator.com/companies/rowboat-labs",
+      "why": "Open-source AI coworker; tiny team with an ex-Twitter founder — contributions are public on GitHub.",
+      "sources": [
+        "https://www.ycombinator.com/companies/rowboat-labs"
+      ]
+    },
+    {
+      "id": "optifye",
+      "name": "Optifye.ai",
+      "website": "https://www.optifye.ai",
+      "domain": "optifye.ai",
+      "oneLiner": "AI cameras for workforce monitoring ",
+      "description": "Optifye deploys AI cameras in factories to monitor operator productivity & SOP adherence in real-time. We work with 5 out of the 10 largest autocomponent manufacturers in India!",
+      "sector": "Industrial AI",
+      "tags": [
+        "ai",
+        "computer-vision",
+        "hardware",
+        "b2b"
+      ],
+      "city": "New Delhi",
+      "founded": 2024,
+      "stage": "Early",
+      "teamSize": 12,
+      "hiring": true,
+      "ycBatch": "Winter 2025",
+      "ycUrl": "https://www.ycombinator.com/companies/optifye-ai",
+      "why": "Computer vision on factory floors; hiring founding engineers (AI/ML).",
+      "sources": [
+        "https://www.ycombinator.com/companies/optifye-ai"
+      ]
+    },
+    {
+      "id": "infinity",
+      "name": "Infinity",
+      "website": "https://www.infinityapp.in",
+      "domain": "infinityapp.in",
+      "oneLiner": "Business banking for cross-border SMBs & Startups",
+      "description": "Infinity is a banking and payments platform for cross-border businesses in India. We help our customers make cross-border payments that are 70% cheaper than traditional methods and earn income on idle cash by investing in government securities.",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "payments",
+        "b2b",
+        "banking-infra"
+      ],
+      "city": "Bengaluru",
+      "founded": 2023,
+      "stage": "Early",
+      "teamSize": 15,
+      "hiring": true,
+      "ycBatch": "Winter 2024",
+      "ycUrl": "https://www.ycombinator.com/companies/infinity",
+      "why": "Cross-border banking for Indian SMBs; open backend role and founders from Amazon/Paytm.",
+      "sources": [
+        "https://www.ycombinator.com/companies/infinity"
+      ]
+    },
+    {
+      "id": "paasa",
+      "name": "Paasa",
+      "website": "https://paasa.com",
+      "domain": "paasa.com",
+      "oneLiner": "Invest in Global Stocks, ETFs, and Strategies from India",
+      "description": "Paasa helps Indians invest in global markets - without middlemen, hidden fees, or paperwork. While high-net-worths in India often have international expenses from children's education to healthcare, most still save in INR, a currency that depreciates ~2–5% per year against the USD. Why? - Broken outward remittance process - Fear of making mistakes in tax or compliance - Paper-heavy onboarding processes of international brokers - Lack of trustworthy guidance Paasa offers a mobile app that enables Indians to trade any stock in any stock market, invest via managed strategies, and automate every c",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "investing",
+        "consumer"
+      ],
+      "city": "Gurugram",
+      "founded": 2024,
+      "stage": "Early",
+      "teamSize": 14,
+      "hiring": false,
+      "ycBatch": "Summer 2024",
+      "ycUrl": "https://www.ycombinator.com/companies/paasa",
+      "why": "Global investing for Indians, founded by ex-SoFi engineers; very early, high ownership.",
+      "sources": [
+        "https://www.ycombinator.com/companies/paasa"
+      ]
+    },
+    {
+      "id": "zuddl",
+      "name": "Zuddl",
+      "website": "http://www.zuddl.com",
+      "domain": "zuddl.com",
+      "oneLiner": "Zuddl is a modular platform for events and webinars that helps event…",
+      "description": "Zuddl is a modular platform for events and webinars that helps event marketers plan and execute events that drive growth. Event teams from global organizations like Microsoft, Google, ServiceNow, Zylo, Postman, TransPerfect and the United Nations trust Zuddl. Our modular approach to event management lets B2B marketers and conferences organizers decide which components they need to build the perfect event and scale their event program. Zuddl is an outcome-oriented platform with a focus on flexibility, and is more partner, less vendor. FUNDING Zuddl being a part Y-Combinator 2020 batch has raise",
+      "sector": "B2B SaaS",
+      "tags": [
+        "saas",
+        "b2b",
+        "events"
+      ],
+      "city": "Hyderabad",
+      "founded": 2020,
+      "stage": "Growth",
+      "teamSize": 120,
+      "hiring": true,
+      "ycBatch": "Summer 2020",
+      "ycUrl": "https://www.ycombinator.com/companies/zuddl",
+      "why": "Events and webinar SaaS selling to global teams from Hyderabad; hiring.",
+      "sources": [
+        "https://www.ycombinator.com/companies/zuddl"
+      ]
+    },
+    {
+      "id": "gosats",
+      "name": "GoSats",
+      "website": "https://gosats.io",
+      "domain": "gosats.io",
+      "oneLiner": "GoSats helps you earn free bitcoin when you shop in India.",
+      "description": "GoSats is a bitcoin rewards app. We help people accumulate free bitcoin as cashbacks and rewards every time they shop in India.",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "crypto",
+        "consumer",
+        "payments"
+      ],
+      "city": "Bengaluru",
+      "founded": 2021,
+      "stage": "Growth",
+      "teamSize": 26,
+      "hiring": true,
+      "ycBatch": "Winter 2022",
+      "ycUrl": "https://www.ycombinator.com/companies/gosats",
+      "why": "Bitcoin rewards on everyday spends; 10 open roles including full-stack and PM.",
+      "sources": [
+        "https://www.ycombinator.com/companies/gosats"
+      ]
+    },
+    {
+      "id": "landeed",
+      "name": "Landeed",
+      "website": "https://www.landeed.com",
+      "domain": "landeed.com",
+      "oneLiner": "Landeed is India’s digital infrastructure for property intelligence,…",
+      "description": "Landeed is the AI-native digital infrastructure for property intelligence, verification, and transactions in India. We provide read/write rails that transform fragmented property and regulatory systems into continuously verified, machine-interpretable state. Powered by Terra, our proprietary property intelligence engine, Landeed converts messy, multi-source records into structured, queryable knowledge that supports legal-grade due diligence, collateral verification, title search, transfers, and property payments. With coverage across 24 states, enterprises go live nationally from day one. We a",
+      "sector": "Proptech",
+      "tags": [
+        "proptech",
+        "ai",
+        "legal",
+        "fintech",
+        "data"
+      ],
+      "city": "Hyderabad",
+      "founded": 2022,
+      "stage": "Early",
+      "teamSize": 35,
+      "hiring": true,
+      "ycBatch": "Summer 2022",
+      "ycUrl": "https://www.ycombinator.com/companies/landeed",
+      "why": "Digitising Indian land records with AI; messy real-world data problems.",
+      "sources": [
+        "https://www.ycombinator.com/companies/landeed"
+      ]
+    },
+    {
+      "id": "clear",
+      "name": "Clear (ClearTax)",
+      "website": "https://clear.in",
+      "domain": "clear.in",
+      "oneLiner": "Fintech SaaS platform for invoices, taxes, wealth management & credit.",
+      "description": "Our mission is to simplify finances, save money and time for millions of Indian businesses and people. We are a technology company that builds trusted, useful and insightful platforms for our clients to run their finances and improve their relationship with money.",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "saas",
+        "b2b",
+        "smb"
+      ],
+      "city": "Bengaluru",
+      "founded": 2011,
+      "stage": "Growth",
+      "teamSize": 900,
+      "hiring": false,
+      "ycBatch": "Summer 2014",
+      "ycUrl": "https://www.ycombinator.com/companies/cleartax",
+      "why": "Tax and compliance software for Indian businesses; mature engineering org.",
+      "sources": [
+        "https://www.ycombinator.com/companies/cleartax"
+      ]
+    },
+    {
+      "id": "loop-health",
+      "name": "Loop Health",
+      "website": "http://www.loophealth.com",
+      "domain": "loophealth.com",
+      "oneLiner": "Modern & comprehensive health insurance plan for employees in India",
+      "description": "Loop Health is a new type of healthcare provider in India combining high-quality primary care and insurance for employers. Employees get unlimited primary care visits at our asset-light clinics, alongside traditional hospitalization insurance. During YC, we grew from 0 to $85,000 ARR with 200% MoM growth. We serve 22 companies and 5500 members across Pune. Employers pay us $15/member/year and we make an additional $25 on prescriptions, lab tests, and hospitalization referrals. Our total gross margins are 70%. 200MM Indians are covered with employer-funded health insurance, representing a $8 bi",
+      "sector": "Healthtech",
+      "tags": [
+        "healthtech",
+        "insurance",
+        "b2b"
+      ],
+      "city": "Pune",
+      "founded": 2017,
+      "stage": "Growth",
+      "teamSize": 27,
+      "hiring": false,
+      "ycBatch": "Winter 2020",
+      "ycUrl": "https://www.ycombinator.com/companies/loop-health",
+      "why": "Primary care plus insurance for employers; healthcare with a product lens.",
+      "sources": [
+        "https://www.ycombinator.com/companies/loop-health"
+      ]
+    },
+    {
+      "id": "morphle",
+      "name": "Morphle Labs",
+      "website": "https://morphlelabs.com",
+      "domain": "morphlelabs.com",
+      "oneLiner": "Robotic Automation for cancer diagnostics - Robotic Microscopes &…",
+      "description": "",
+      "sector": "Medical robotics",
+      "tags": [
+        "hardware",
+        "robotics",
+        "healthtech",
+        "computer-vision"
+      ],
+      "city": "Bengaluru",
+      "founded": 2017,
+      "stage": "Early",
+      "teamSize": 65,
+      "hiring": true,
+      "ycBatch": "Winter 2020",
+      "ycUrl": "https://www.ycombinator.com/companies/morphle-labs",
+      "why": "Vision-guided robotics for pathology; one of few deep-hardware startups in India; hiring.",
+      "sources": [
+        "https://www.ycombinator.com/companies/morphle-labs"
+      ]
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "website": "https://www.postman.com",
+      "domain": "postman.com",
+      "oneLiner": "The API platform for building and using APIs",
+      "description": "",
+      "sector": "Developer tools",
+      "tags": [
+        "devtools",
+        "api",
+        "saas",
+        "b2b"
+      ],
+      "city": "Bengaluru",
+      "founded": 2014,
+      "stage": "Growth",
+      "teamSize": null,
+      "hiring": null,
+      "ycBatch": null,
+      "ycUrl": null,
+      "why": "The best-known Indian developer-tools company; started as a side project by a BITS student-turned-engineer.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Postman_(software)",
+        "https://www.insightpartners.com/?p=16909"
+      ]
+    },
+    {
+      "id": "sarvam",
+      "name": "Sarvam AI",
+      "website": "https://www.sarvam.ai",
+      "domain": "sarvam.ai",
+      "oneLiner": "Full-stack generative AI for Indian languages",
+      "description": "",
+      "sector": "Foundation models",
+      "tags": [
+        "ai",
+        "genai",
+        "nlp",
+        "voice-ai",
+        "open-source"
+      ],
+      "city": "Bengaluru",
+      "founded": 2023,
+      "stage": "Early",
+      "teamSize": null,
+      "hiring": null,
+      "ycBatch": null,
+      "ycUrl": null,
+      "why": "India's flagship sovereign-AI lab; frontier model work in Indian languages.",
+      "sources": [
+        "https://www.sarvam.ai/about-us",
+        "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html"
+      ]
+    },
+    {
+      "id": "browserstack",
+      "name": "BrowserStack",
+      "website": "https://www.browserstack.com",
+      "domain": "browserstack.com",
+      "oneLiner": "Cloud platform for testing websites and mobile apps on real devices",
+      "description": "",
+      "sector": "Developer tools",
+      "tags": [
+        "devtools",
+        "saas",
+        "b2b"
+      ],
+      "city": "Mumbai",
+      "founded": 2011,
+      "stage": "Growth",
+      "teamSize": null,
+      "hiring": null,
+      "ycBatch": null,
+      "ycUrl": null,
+      "why": "Bootstrapped-to-global devtools company built by two IIT Bombay roommates; heavy infra engineering.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/BrowserStack",
+        "https://acr.iitbombay.org/awards/mr-ritesh-arora/"
+      ]
+    },
+    {
+      "id": "smallcase",
+      "name": "smallcase",
+      "website": "https://www.smallcase.com",
+      "domain": "smallcase.com",
+      "oneLiner": "Thematic stock and ETF portfolios for Indian investors",
+      "description": "",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "investing",
+        "consumer",
+        "api"
+      ],
+      "city": "Bengaluru",
+      "founded": 2015,
+      "stage": "Growth",
+      "teamSize": null,
+      "hiring": null,
+      "ycBatch": null,
+      "ycUrl": null,
+      "why": "Investment infrastructure plugged into most Indian brokers; IIT Kharagpur founding team.",
+      "sources": [
+        "https://yourstory.com/2021/10/turning-point-smallcase-zerodha-stock-trading",
+        "https://india.entrepreneur.com/technology/how-smallcase-is-making-equity-investments-simpler/344293"
+      ]
+    },
+    {
+      "id": "atlan",
+      "name": "Atlan",
+      "website": "https://atlan.com",
+      "domain": "atlan.com",
+      "oneLiner": "Metadata and context layer for data and AI teams",
+      "description": "",
+      "sector": "Data infrastructure",
+      "tags": [
+        "data",
+        "saas",
+        "enterprise",
+        "ai",
+        "b2b"
+      ],
+      "city": "Remote (India + global)",
+      "founded": 2019,
+      "stage": "Growth",
+      "teamSize": null,
+      "hiring": null,
+      "ycBatch": null,
+      "ycUrl": null,
+      "why": "Global data/AI SaaS with Indian founders and a remote-first culture.",
+      "sources": [
+        "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company",
+        "https://atlan.com/authors/prukalpa-sankar/"
+      ]
+    },
+    {
+      "id": "rapido",
+      "name": "Rapido",
+      "website": "https://www.rapido.bike",
+      "domain": "rapido.bike",
+      "oneLiner": "Bike-taxi, auto and cab rides across Indian cities",
+      "description": "",
+      "sector": "Mobility",
+      "tags": [
+        "mobility",
+        "consumer",
+        "logistics"
+      ],
+      "city": "Bengaluru",
+      "founded": 2015,
+      "stage": "Growth",
+      "teamSize": null,
+      "hiring": null,
+      "ycBatch": null,
+      "ycUrl": null,
+      "why": "Broke the Uber–Ola duopoly with a tier-2-first strategy; massive real-time marketplace problems.",
+      "sources": [
+        "https://startuptalky.com/rapido-success-story/",
+        "https://westbridgecap.com/people/founder/pavan-guntupalli"
+      ]
+    },
+    {
+      "id": "hasura",
+      "name": "Hasura",
+      "website": "https://hasura.io",
+      "domain": "hasura.io",
+      "oneLiner": "Instant GraphQL and data APIs (now also PromptQL)",
+      "description": "",
+      "sector": "Developer tools",
+      "tags": [
+        "devtools",
+        "api",
+        "open-source",
+        "data",
+        "ai"
+      ],
+      "city": "Bengaluru",
+      "founded": 2017,
+      "stage": "Growth",
+      "teamSize": null,
+      "hiring": null,
+      "ycBatch": null,
+      "ycUrl": null,
+      "why": "Open-source devtools unicorn founded in Bengaluru; pioneer of the open-core model from India.",
+      "sources": [
+        "https://analyticsindiamag.com/ai-features/why-hasuras-entry-into-the-unicorn-is-a-major-milestone-for-indias-open-source-ecosystem",
+        "https://acr.iitm.ac.in/shri-tanmai-gopal-dd-cs-12-head-engineering-co-founder-hasura-core-tech-startup/"
+      ]
+    },
+    {
+      "id": "cred",
+      "name": "CRED",
+      "website": "https://cred.club",
+      "domain": "cred.club",
+      "oneLiner": "Members-only rewards and payments for credit-card users",
+      "description": "",
+      "sector": "Fintech",
+      "tags": [
+        "fintech",
+        "payments",
+        "consumer"
+      ],
+      "city": "Bengaluru",
+      "founded": 2018,
+      "stage": "Growth",
+      "teamSize": null,
+      "hiring": null,
+      "ycBatch": null,
+      "ycUrl": null,
+      "why": "Known for design and engineering craft; a founder known for thinking in public.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kunal_Shah"
+      ]
+    },
+    {
+      "id": "krutrim",
+      "name": "Krutrim",
+      "website": "https://www.olakrutrim.com",
+      "domain": "olakrutrim.com",
+      "oneLiner": "AI models and cloud built in India",
+      "description": "",
+      "sector": "Foundation models",
+      "tags": [
+        "ai",
+        "genai",
+        "nlp",
+        "cloud"
+      ],
+      "city": "Bengaluru",
+      "founded": 2023,
+      "stage": "Growth",
+      "teamSize": null,
+      "hiring": null,
+      "ycBatch": null,
+      "ycUrl": null,
+      "why": "Building Indian AI models and GPU cloud; large-scale AI infra exposure.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bhavish_Aggarwal"
+      ]
+    }
+  ],
+  "founders": [
+    {
+      "id": "razorpay--harshil-mathur",
+      "companyId": "razorpay",
+      "name": "Harshil Mathur",
+      "firstName": "Harshil",
+      "lastName": "Mathur",
+      "role": "Co-founder & CEO",
+      "education": [
+        "IIT Roorkee"
+      ],
+      "past": [
+        "Schlumberger"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founded Razorpay in 2014 after meeting Shashank at IIT Roorkee.",
+      "sources": [
+        "https://www.ycombinator.com/companies/razorpay"
+      ]
+    },
+    {
+      "id": "razorpay--shashank-kumar",
+      "companyId": "razorpay",
+      "name": "Shashank Kumar",
+      "firstName": "Shashank",
+      "lastName": "Kumar",
+      "role": "Co-founder & MD",
+      "education": [
+        "IIT Roorkee"
+      ],
+      "past": [
+        "Microsoft"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founded Razorpay; previously at Microsoft.",
+      "sources": [
+        "https://www.ycombinator.com/companies/razorpay"
+      ]
+    },
+    {
+      "id": "zepto--aadit-palicha",
+      "companyId": "zepto",
+      "name": "Aadit Palicha",
+      "firstName": "Aadit",
+      "lastName": "Palicha",
+      "role": "Co-founder & CEO",
+      "education": [
+        "Stanford University"
+      ],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Left Stanford to start Zepto (YC W21).",
+      "sources": [
+        "https://www.ycombinator.com/companies/zepto"
+      ]
+    },
+    {
+      "id": "zepto--kaivalya-vohra",
+      "companyId": "zepto",
+      "name": "Kaivalya Vohra",
+      "firstName": "Kaivalya",
+      "lastName": "Vohra",
+      "role": "Co-founder",
+      "education": [
+        "Stanford University"
+      ],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Left Stanford to co-found Zepto.",
+      "sources": [
+        "https://www.ycombinator.com/companies/zepto"
+      ]
+    },
+    {
+      "id": "cashfree--akash-sinha",
+      "companyId": "cashfree",
+      "name": "Akash Sinha",
+      "firstName": "Akash",
+      "lastName": "Sinha",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Cashfree Payments (YC S17).",
+      "sources": [
+        "https://www.ycombinator.com/companies/cashfree-payments"
+      ]
+    },
+    {
+      "id": "cashfree--reeju-datta",
+      "companyId": "cashfree",
+      "name": "Reeju Datta",
+      "firstName": "Reeju",
+      "lastName": "Datta",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Cashfree Payments.",
+      "sources": [
+        "https://www.ycombinator.com/companies/cashfree-payments"
+      ]
+    },
+    {
+      "id": "khatabook--ravish-naresh",
+      "companyId": "khatabook",
+      "name": "Ravish Naresh",
+      "firstName": "Ravish",
+      "lastName": "Naresh",
+      "role": "Co-founder & CEO",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Founder and CEO of Khatabook (YC S18).",
+      "sources": [
+        "https://www.ycombinator.com/companies/khatabook"
+      ]
+    },
+    {
+      "id": "okcredit--harsh-pokharna",
+      "companyId": "okcredit",
+      "name": "Harsh Pokharna",
+      "firstName": "Harsh",
+      "lastName": "Pokharna",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of OkCredit (YC S18).",
+      "sources": [
+        "https://www.ycombinator.com/companies/okcredit"
+      ]
+    },
+    {
+      "id": "okcredit--gaurav-kumar",
+      "companyId": "okcredit",
+      "name": "Gaurav Kumar",
+      "firstName": "Gaurav",
+      "lastName": "Kumar",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of OkCredit.",
+      "sources": [
+        "https://www.ycombinator.com/companies/okcredit"
+      ]
+    },
+    {
+      "id": "okcredit--aditya-prasad",
+      "companyId": "okcredit",
+      "name": "Aditya Prasad",
+      "firstName": "Aditya",
+      "lastName": "Prasad",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of OkCredit.",
+      "sources": [
+        "https://www.ycombinator.com/companies/okcredit"
+      ]
+    },
+    {
+      "id": "vahan--madhav-krishna",
+      "companyId": "vahan",
+      "name": "Madhav Krishna",
+      "firstName": "Madhav",
+      "lastName": "Krishna",
+      "role": "Founder & CEO",
+      "education": [
+        "Columbia University"
+      ],
+      "past": [],
+      "interests": [
+        "machine learning",
+        "social impact"
+      ],
+      "hometown": null,
+      "bio": "Background in AI/ML (Master's in AI, Columbia); WEF Technology Pioneer.",
+      "sources": [
+        "https://www.ycombinator.com/companies/vahan"
+      ]
+    },
+    {
+      "id": "writesonic--samanyou-garg",
+      "companyId": "writesonic",
+      "name": "Samanyou Garg",
+      "firstName": "Samanyou",
+      "lastName": "Garg",
+      "role": "Founder & CEO",
+      "education": [
+        "University of Manchester"
+      ],
+      "past": [],
+      "interests": [
+        "machine learning",
+        "research"
+      ],
+      "hometown": null,
+      "bio": "CS graduate from Manchester; won the 2019 Global Undergraduate Award for ML research on group emotion recognition.",
+      "sources": [
+        "https://www.ycombinator.com/companies/writesonic"
+      ]
+    },
+    {
+      "id": "fampay--sambhav-jain",
+      "companyId": "fampay",
+      "name": "Sambhav Jain",
+      "firstName": "Sambhav",
+      "lastName": "Jain",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of FamPay, building payments for teenagers in India.",
+      "sources": [
+        "https://www.ycombinator.com/companies/fampay"
+      ]
+    },
+    {
+      "id": "fampay--kush-taneja",
+      "companyId": "fampay",
+      "name": "Kush Taneja",
+      "firstName": "Kush",
+      "lastName": "Taneja",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Founded FamPay at 21.",
+      "sources": [
+        "https://www.ycombinator.com/companies/fampay"
+      ]
+    },
+    {
+      "id": "leena-ai--adit-jain",
+      "companyId": "leena-ai",
+      "name": "Adit Jain",
+      "firstName": "Adit",
+      "lastName": "Jain",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Leena AI (YC S18).",
+      "sources": [
+        "https://www.ycombinator.com/companies/leena-ai"
+      ]
+    },
+    {
+      "id": "leena-ai--mayank-goyal",
+      "companyId": "leena-ai",
+      "name": "Mayank Goyal",
+      "firstName": "Mayank",
+      "lastName": "Goyal",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Leena AI.",
+      "sources": [
+        "https://www.ycombinator.com/companies/leena-ai"
+      ]
+    },
+    {
+      "id": "leena-ai--anand-kumar-prajapati",
+      "companyId": "leena-ai",
+      "name": "Anand Kumar Prajapati",
+      "firstName": "Anand",
+      "lastName": "Prajapati",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Leena AI.",
+      "sources": [
+        "https://www.ycombinator.com/companies/leena-ai"
+      ]
+    },
+    {
+      "id": "inito--aayush-rai",
+      "companyId": "inito",
+      "name": "Aayush Rai",
+      "firstName": "Aayush",
+      "lastName": "Rai",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Inito (YC W19).",
+      "sources": [
+        "https://www.ycombinator.com/companies/inito"
+      ]
+    },
+    {
+      "id": "inito--varun-av",
+      "companyId": "inito",
+      "name": "Varun AV",
+      "firstName": "Varun",
+      "lastName": "AV",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Inito.",
+      "sources": [
+        "https://www.ycombinator.com/companies/inito"
+      ]
+    },
+    {
+      "id": "adalat-ai--utkarsh-saxena",
+      "companyId": "adalat-ai",
+      "name": "Utkarsh Saxena",
+      "firstName": "Utkarsh",
+      "lastName": "Saxena",
+      "role": "Co-founder & CEO",
+      "education": [
+        "Harvard University",
+        "University of Oxford"
+      ],
+      "past": [
+        "Supreme Court of India"
+      ],
+      "interests": [
+        "law",
+        "public policy"
+      ],
+      "hometown": null,
+      "bio": "Former Supreme Court of India law clerk; LLM (Harvard Law), MPA/ID (Harvard Kennedy School), PhD (Oxford).",
+      "sources": [
+        "https://www.ycombinator.com/companies/adalat-ai"
+      ]
+    },
+    {
+      "id": "adalat-ai--arghya-bhattacharya",
+      "companyId": "adalat-ai",
+      "name": "Arghya Bhattacharya",
+      "firstName": "Arghya",
+      "lastName": "Bhattacharya",
+      "role": "Co-founder & CTO",
+      "education": [
+        "IIIT Hyderabad"
+      ],
+      "past": [
+        "Enterpret",
+        "Equal"
+      ],
+      "interests": [
+        "nlp",
+        "speech",
+        "research"
+      ],
+      "hometown": null,
+      "bio": "BTech and MS from IIIT Hyderabad; first engineer at Enterpret, led ML engineering at Equal; NLP and Indic speech researcher.",
+      "sources": [
+        "https://www.ycombinator.com/companies/adalat-ai"
+      ]
+    },
+    {
+      "id": "bolna--maitreya-wagh",
+      "companyId": "bolna",
+      "name": "Maitreya Wagh",
+      "firstName": "Maitreya",
+      "lastName": "Wagh",
+      "role": "Co-founder & CEO",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Engineer turned consultant turned AI founder.",
+      "sources": [
+        "https://www.ycombinator.com/companies/bolna-ai"
+      ]
+    },
+    {
+      "id": "bolna--prateek-sachan",
+      "companyId": "bolna",
+      "name": "Prateek Sachan",
+      "firstName": "Prateek",
+      "lastName": "Sachan",
+      "role": "Co-founder & CTO",
+      "education": [],
+      "past": [
+        "Zomato",
+        "Tata 1mg",
+        "BrowserStack",
+        "Atlassian"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Previously built and scaled systems at Zomato, Tata 1mg, BrowserStack and Atlassian.",
+      "sources": [
+        "https://www.ycombinator.com/companies/bolna-ai"
+      ]
+    },
+    {
+      "id": "clueso--akash-anand",
+      "companyId": "clueso",
+      "name": "Akash Anand",
+      "firstName": "Akash",
+      "lastName": "Anand",
+      "role": "Co-founder & CEO",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder and CEO of Clueso (YC W23).",
+      "sources": [
+        "https://www.ycombinator.com/companies/clueso"
+      ]
+    },
+    {
+      "id": "clueso--neel-balar",
+      "companyId": "clueso",
+      "name": "Neel Balar",
+      "firstName": "Neel",
+      "lastName": "Balar",
+      "role": "Co-founder & CBO",
+      "education": [
+        "IIT Madras"
+      ],
+      "past": [
+        "Desklamp"
+      ],
+      "interests": [
+        "hyperloop",
+        "hardware",
+        "consumer apps"
+      ],
+      "hometown": null,
+      "bio": "Studied Engineering Design and Data Science at IIT Madras; led the student Hyperloop team and built a note-taking app to 20K+ users.",
+      "sources": [
+        "https://www.ycombinator.com/companies/clueso"
+      ]
+    },
+    {
+      "id": "clueso--prajwal-prakash",
+      "companyId": "clueso",
+      "name": "Prajwal Prakash",
+      "firstName": "Prajwal",
+      "lastName": "Prakash",
+      "role": "Co-founder & CTO",
+      "education": [
+        "IIT Madras"
+      ],
+      "past": [
+        "Adobe",
+        "Desklamp"
+      ],
+      "interests": [
+        "quantum computing",
+        "machine learning"
+      ],
+      "hometown": null,
+      "bio": "IIT Madras CS 2022 (top of batch); built Desklamp, interned at Adobe AI, co-founded a quantum ML group.",
+      "sources": [
+        "https://www.ycombinator.com/companies/clueso"
+      ]
+    },
+    {
+      "id": "superkalam--vimal-singh-rathore",
+      "companyId": "superkalam",
+      "name": "Vimal Singh Rathore",
+      "firstName": "Vimal",
+      "lastName": "Rathore",
+      "role": "Co-founder & CEO",
+      "education": [],
+      "past": [
+        "Unacademy",
+        "Coursavy"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Founding team member and growth leader at Unacademy; bootstrapped Coursavy to an exit.",
+      "sources": [
+        "https://www.ycombinator.com/companies/superkalam"
+      ]
+    },
+    {
+      "id": "superkalam--aseem-gupta",
+      "companyId": "superkalam",
+      "name": "Aseem Gupta",
+      "firstName": "Aseem",
+      "lastName": "Gupta",
+      "role": "Co-founder & CTO",
+      "education": [],
+      "past": [
+        "Razorpay"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Early engineering team at Razorpay; built consumer products handling $3B+ in transactions.",
+      "sources": [
+        "https://www.ycombinator.com/companies/superkalam"
+      ]
+    },
+    {
+      "id": "drdroid--siddarth-jain",
+      "companyId": "drdroid",
+      "name": "Siddarth Jain",
+      "firstName": "Siddarth",
+      "lastName": "Jain",
+      "role": "Co-founder & CEO",
+      "education": [
+        "IIT Delhi"
+      ],
+      "past": [
+        "Accel",
+        "Shadowfax"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Electrical Engineering at IIT Delhi; investor at Accel; data scientist and chief of staff at Shadowfax.",
+      "sources": [
+        "https://www.ycombinator.com/companies/drdroid"
+      ]
+    },
+    {
+      "id": "drdroid--dipesh-mittal",
+      "companyId": "drdroid",
+      "name": "Dipesh Mittal",
+      "firstName": "Dipesh",
+      "lastName": "Mittal",
+      "role": "Co-founder",
+      "education": [],
+      "past": [
+        "Shadowfax",
+        "PayPal",
+        "Labstreet"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "~10 years of software engineering across Shadowfax, Labstreet and PayPal.",
+      "sources": [
+        "https://www.ycombinator.com/companies/drdroid"
+      ]
+    },
+    {
+      "id": "codingal--vivek-prakash",
+      "companyId": "codingal",
+      "name": "Vivek Prakash",
+      "firstName": "Vivek",
+      "lastName": "Prakash",
+      "role": "Co-founder",
+      "education": [
+        "IIT Roorkee"
+      ],
+      "past": [
+        "HackerEarth"
+      ],
+      "interests": [
+        "competitive programming",
+        "education"
+      ],
+      "hometown": null,
+      "bio": "B.Tech + M.Tech CS from IIT Roorkee (2013); co-founded HackerEarth.",
+      "sources": [
+        "https://www.ycombinator.com/companies/codingal"
+      ]
+    },
+    {
+      "id": "codingal--satyam-baranwal",
+      "companyId": "codingal",
+      "name": "Satyam Baranwal",
+      "firstName": "Satyam",
+      "lastName": "Baranwal",
+      "role": "Co-founder",
+      "education": [
+        "IIT (ISM) Dhanbad"
+      ],
+      "past": [
+        "Reliance Power",
+        "Skillovate"
+      ],
+      "interests": [
+        "education"
+      ],
+      "hometown": null,
+      "bio": "IIT Dhanbad alumnus; built Skillovate, a coding company for kids.",
+      "sources": [
+        "https://www.ycombinator.com/companies/codingal"
+      ]
+    },
+    {
+      "id": "groww--lalit-keshre",
+      "companyId": "groww",
+      "name": "Lalit Keshre",
+      "firstName": "Lalit",
+      "lastName": "Keshre",
+      "role": "Co-founder & CEO",
+      "education": [
+        "IIT Bombay"
+      ],
+      "past": [
+        "Flipkart",
+        "Ittiam Systems",
+        "Eduflix"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "IIT Bombay alum; led products at Flipkart before co-founding Groww.",
+      "sources": [
+        "https://www.ycombinator.com/companies/groww",
+        "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+      ]
+    },
+    {
+      "id": "groww--harsh-jain",
+      "companyId": "groww",
+      "name": "Harsh Jain",
+      "firstName": "Harsh",
+      "lastName": "Jain",
+      "role": "Co-founder & COO",
+      "education": [
+        "IIT Delhi",
+        "UCLA"
+      ],
+      "past": [
+        "Flipkart"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "B.Tech/M.Tech IIT Delhi, MBA UCLA; product manager at Flipkart.",
+      "sources": [
+        "https://www.ycombinator.com/companies/groww",
+        "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+      ]
+    },
+    {
+      "id": "groww--neeraj-singh",
+      "companyId": "groww",
+      "name": "Neeraj Singh",
+      "firstName": "Neeraj",
+      "lastName": "Singh",
+      "role": "Co-founder & CTO",
+      "education": [
+        "ITM Gwalior",
+        "CDAC"
+      ],
+      "past": [
+        "Flipkart"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "BE (IT) from ITM Gwalior, PG Diploma from CDAC; ex-Flipkart.",
+      "sources": [
+        "https://www.ycombinator.com/companies/groww",
+        "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+      ]
+    },
+    {
+      "id": "groww--ishan-bansal",
+      "companyId": "groww",
+      "name": "Ishan Bansal",
+      "firstName": "Ishan",
+      "lastName": "Bansal",
+      "role": "Co-founder",
+      "education": [
+        "BITS Pilani",
+        "XLRI"
+      ],
+      "past": [
+        "Flipkart",
+        "Naspers",
+        "ICICI Securities"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "BITS Pilani BE, XLRI MBA; corporate development at Flipkart, M&A at Naspers.",
+      "sources": [
+        "https://www.ycombinator.com/companies/groww",
+        "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+      ]
+    },
+    {
+      "id": "meesho--vidit-aatrey",
+      "companyId": "meesho",
+      "name": "Vidit Aatrey",
+      "firstName": "Vidit",
+      "lastName": "Aatrey",
+      "role": "Co-founder & CEO",
+      "education": [
+        "IIT Delhi"
+      ],
+      "past": [
+        "ITC",
+        "InMobi"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "IIT Delhi; worked at ITC and InMobi before Meesho.",
+      "sources": [
+        "https://www.ycombinator.com/companies/meesho"
+      ]
+    },
+    {
+      "id": "meesho--sanjeev-barnwal",
+      "companyId": "meesho",
+      "name": "Sanjeev Barnwal",
+      "firstName": "Sanjeev",
+      "lastName": "Barnwal",
+      "role": "Co-founder & CTO",
+      "education": [
+        "IIT Delhi"
+      ],
+      "past": [
+        "Sony"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "IIT Delhi; worked on camera technology at Sony in Japan.",
+      "sources": [
+        "https://www.ycombinator.com/companies/meesho"
+      ]
+    },
+    {
+      "id": "decentro--rohit-taneja",
+      "companyId": "decentro",
+      "name": "Rohit Taneja",
+      "firstName": "Rohit",
+      "lastName": "Taneja",
+      "role": "Founder & CEO",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Founder of Decentro; previously worked on Indian banking APIs.",
+      "sources": [
+        "https://www.ycombinator.com/companies/decentro"
+      ]
+    },
+    {
+      "id": "weekday--amit-singh",
+      "companyId": "weekday",
+      "name": "Amit Singh",
+      "firstName": "Amit",
+      "lastName": "Singh",
+      "role": "Co-founder",
+      "education": [],
+      "past": [
+        "Memer"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Previously built and exited Memer, a consumer social company.",
+      "sources": [
+        "https://www.ycombinator.com/companies/weekday"
+      ]
+    },
+    {
+      "id": "weekday--chetan-dalal",
+      "companyId": "weekday",
+      "name": "Chetan Dalal",
+      "firstName": "Chetan",
+      "lastName": "Dalal",
+      "role": "Co-founder",
+      "education": [],
+      "past": [
+        "Memer",
+        "Google",
+        "Goldman Sachs",
+        "Nexus Venture Partners"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Founded Memer (acquired by ShareChat); earlier at Google, Goldman Sachs and Nexus.",
+      "sources": [
+        "https://www.ycombinator.com/companies/weekday"
+      ]
+    },
+    {
+      "id": "weekday--anubhav-malik",
+      "companyId": "weekday",
+      "name": "Anubhav Malik",
+      "firstName": "Anubhav",
+      "lastName": "Malik",
+      "role": "Co-founder",
+      "education": [],
+      "past": [
+        "Unacademy",
+        "ShareChat",
+        "Memer"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Built tech at Unacademy, ShareChat and Memer.",
+      "sources": [
+        "https://www.ycombinator.com/companies/weekday"
+      ]
+    },
+    {
+      "id": "rowboat--arjun-maheswaran",
+      "companyId": "rowboat",
+      "name": "Arjun Maheswaran",
+      "firstName": "Arjun",
+      "lastName": "Maheswaran",
+      "role": "Co-founder & CEO",
+      "education": [],
+      "past": [
+        "Agara AI",
+        "Twitter"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founded Agara AI (acquired by Coinbase); ex-Twitter.",
+      "sources": [
+        "https://www.ycombinator.com/companies/rowboat-labs"
+      ]
+    },
+    {
+      "id": "rowboat--ramnique-singh",
+      "companyId": "rowboat",
+      "name": "Ramnique Singh",
+      "firstName": "Ramnique",
+      "lastName": "Singh",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder at Rowboat Labs.",
+      "sources": [
+        "https://www.ycombinator.com/companies/rowboat-labs"
+      ]
+    },
+    {
+      "id": "optifye--vivaan-baid",
+      "companyId": "optifye",
+      "name": "Vivaan Baid",
+      "firstName": "Vivaan",
+      "lastName": "Baid",
+      "role": "Co-founder & CEO",
+      "education": [
+        "Duke University"
+      ],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Studied CS and psychology at Duke; family runs a manufacturing business.",
+      "sources": [
+        "https://www.ycombinator.com/companies/optifye-ai"
+      ]
+    },
+    {
+      "id": "optifye--kushal-mohta",
+      "companyId": "optifye",
+      "name": "Kushal Mohta",
+      "firstName": "Kushal",
+      "lastName": "Mohta",
+      "role": "Co-founder",
+      "education": [
+        "Duke University"
+      ],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "ECE and CS at Duke; built an efficiency system at an auto-gears manufacturer.",
+      "sources": [
+        "https://www.ycombinator.com/companies/optifye-ai"
+      ]
+    },
+    {
+      "id": "infinity--sourav-choraria",
+      "companyId": "infinity",
+      "name": "Sourav Choraria",
+      "firstName": "Sourav",
+      "lastName": "Choraria",
+      "role": "Co-founder & CEO",
+      "education": [],
+      "past": [
+        "Paytm",
+        "ClinMD"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founded ClinMD (2016); former head of growth at Paytm Money.",
+      "sources": [
+        "https://www.ycombinator.com/companies/infinity"
+      ]
+    },
+    {
+      "id": "infinity--sidharth-choraria",
+      "companyId": "infinity",
+      "name": "Sidharth Choraria",
+      "firstName": "Sidharth",
+      "lastName": "Choraria",
+      "role": "Co-founder & CTO",
+      "education": [
+        "Birla Institute of Technology",
+        "ISB"
+      ],
+      "past": [
+        "Amazon",
+        "Paytm",
+        "MakeMyTrip",
+        "ClinMD"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "CS at BIT, MBA at ISB; engineer/PM at Amazon Appstore, founding engineer at Paytm Travel.",
+      "sources": [
+        "https://www.ycombinator.com/companies/infinity"
+      ]
+    },
+    {
+      "id": "paasa--nitish-sahni",
+      "companyId": "paasa",
+      "name": "Nitish Sahni",
+      "firstName": "Nitish",
+      "lastName": "Sahni",
+      "role": "Co-founder & CEO",
+      "education": [
+        "UC Berkeley"
+      ],
+      "past": [
+        "SoFi"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Berkeley EECS '23; previously software engineer at SoFi.",
+      "sources": [
+        "https://www.ycombinator.com/companies/paasa"
+      ]
+    },
+    {
+      "id": "paasa--sparsh-sharma",
+      "companyId": "paasa",
+      "name": "Sparsh Sharma",
+      "firstName": "Sparsh",
+      "lastName": "Sharma",
+      "role": "Co-founder & CPO",
+      "education": [],
+      "past": [
+        "SoFi"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Led design on Student Loan Refinance at SoFi.",
+      "sources": [
+        "https://www.ycombinator.com/companies/paasa"
+      ]
+    },
+    {
+      "id": "zuddl--bharath-varma",
+      "companyId": "zuddl",
+      "name": "Bharath Varma",
+      "firstName": "Bharath",
+      "lastName": "Varma",
+      "role": "Co-founder",
+      "education": [],
+      "past": [
+        "Phoenix Live"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Studied economics; started event agency Phoenix Live in 2014.",
+      "sources": [
+        "https://www.ycombinator.com/companies/zuddl"
+      ]
+    },
+    {
+      "id": "zuddl--vedha-sayyaparaju",
+      "companyId": "zuddl",
+      "name": "Vedha Sayyaparaju",
+      "firstName": "Vedha",
+      "lastName": "Sayyaparaju",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Zuddl (YC S20).",
+      "sources": [
+        "https://www.ycombinator.com/companies/zuddl"
+      ]
+    },
+    {
+      "id": "gosats--mohammed-roshan",
+      "companyId": "gosats",
+      "name": "Mohammed Roshan",
+      "firstName": "Mohammed",
+      "lastName": "Roshan",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of GoSats (YC W22).",
+      "sources": [
+        "https://www.ycombinator.com/companies/gosats"
+      ]
+    },
+    {
+      "id": "gosats--roshni-aslam",
+      "companyId": "gosats",
+      "name": "Roshni Aslam",
+      "firstName": "Roshni",
+      "lastName": "Aslam",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of GoSats.",
+      "sources": [
+        "https://www.ycombinator.com/companies/gosats"
+      ]
+    },
+    {
+      "id": "landeed--zj-lin",
+      "companyId": "landeed",
+      "name": "ZJ Lin",
+      "firstName": "ZJ",
+      "lastName": "Lin",
+      "role": "Co-founder & CPO",
+      "education": [],
+      "past": [
+        "GoLorry"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder/CPO of GoLorry (YC W16) 2015–2022, then Landeed.",
+      "sources": [
+        "https://www.ycombinator.com/companies/landeed"
+      ]
+    },
+    {
+      "id": "landeed--j-richards",
+      "companyId": "landeed",
+      "name": "J Richards",
+      "firstName": "J",
+      "lastName": "Richards",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Landeed (YC S22).",
+      "sources": [
+        "https://www.ycombinator.com/companies/landeed"
+      ]
+    },
+    {
+      "id": "clear--archit-gupta",
+      "companyId": "clear",
+      "name": "Archit Gupta",
+      "firstName": "Archit",
+      "lastName": "Gupta",
+      "role": "Founder & CEO",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Founder and CEO of Clear (YC S14).",
+      "sources": [
+        "https://www.ycombinator.com/companies/cleartax"
+      ]
+    },
+    {
+      "id": "clear--srivatsan-chari",
+      "companyId": "clear",
+      "name": "Srivatsan Chari",
+      "firstName": "Srivatsan",
+      "lastName": "Chari",
+      "role": "Co-founder, Head of Product",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder and head of product at Clear.",
+      "sources": [
+        "https://www.ycombinator.com/companies/cleartax"
+      ]
+    },
+    {
+      "id": "clear--ankit-solanki",
+      "companyId": "clear",
+      "name": "Ankit Solanki",
+      "firstName": "Ankit",
+      "lastName": "Solanki",
+      "role": "Co-founder & CTO",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder and CTO at Clear.",
+      "sources": [
+        "https://www.ycombinator.com/companies/cleartax"
+      ]
+    },
+    {
+      "id": "loop-health--ryan-singh",
+      "companyId": "loop-health",
+      "name": "Ryan Singh",
+      "firstName": "Ryan",
+      "lastName": "Singh",
+      "role": "Co-founder & COO",
+      "education": [
+        "UIUC"
+      ],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Finance and marketing at UIUC; co-founded the iVenture Accelerator there.",
+      "sources": [
+        "https://www.ycombinator.com/companies/loop-health"
+      ]
+    },
+    {
+      "id": "loop-health--mayank-kale",
+      "companyId": "loop-health",
+      "name": "Mayank Kale",
+      "firstName": "Mayank",
+      "lastName": "Kale",
+      "role": "Co-founder",
+      "education": [],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "Co-founder of Loop Health (YC W20).",
+      "sources": [
+        "https://www.ycombinator.com/companies/loop-health"
+      ]
+    },
+    {
+      "id": "morphle--rohit-hiwale",
+      "companyId": "morphle",
+      "name": "Rohit Hiwale",
+      "firstName": "Rohit",
+      "lastName": "Hiwale",
+      "role": "Founder",
+      "education": [],
+      "past": [],
+      "interests": [
+        "robotics",
+        "hardware"
+      ],
+      "hometown": null,
+      "bio": "Product geek and hard-tech enthusiast building vision-guided robotics for medical devices.",
+      "sources": [
+        "https://www.ycombinator.com/companies/morphle-labs"
+      ]
+    },
+    {
+      "id": "postman--abhinav-asthana",
+      "companyId": "postman",
+      "name": "Abhinav Asthana",
+      "firstName": "Abhinav",
+      "lastName": "Asthana",
+      "role": "Co-founder & CEO",
+      "education": [
+        "BITS Pilani"
+      ],
+      "past": [
+        "Yahoo",
+        "TeliportMe"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "BITS Pilani (Goa); started Postman as a side project while at Yahoo Bangalore.",
+      "sources": [
+        "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman"
+      ]
+    },
+    {
+      "id": "postman--ankit-sobti",
+      "companyId": "postman",
+      "name": "Ankit Sobti",
+      "firstName": "Ankit",
+      "lastName": "Sobti",
+      "role": "Co-founder & CTO",
+      "education": [],
+      "past": [
+        "Yahoo",
+        "Media.net"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Met Abhinav at Yahoo; previously product manager at Media.net.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Postman_(software)",
+        "https://www.insightpartners.com/?p=16909"
+      ]
+    },
+    {
+      "id": "postman--abhijit-kane",
+      "companyId": "postman",
+      "name": "Abhijit Kane",
+      "firstName": "Abhijit",
+      "lastName": "Kane",
+      "role": "Co-founder & CPO",
+      "education": [
+        "BITS Pilani"
+      ],
+      "past": [
+        "Walmart Labs",
+        "TeliportMe"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Dual degree (CS + economics) at BITS Hyderabad; engineer at Walmart Labs.",
+      "sources": [
+        "https://yourstory.com/2019/11/abhijit-kane-startup-postman-vmware-walmart-labs-adobe"
+      ]
+    },
+    {
+      "id": "sarvam--pratyush-kumar",
+      "companyId": "sarvam",
+      "name": "Pratyush Kumar",
+      "firstName": "Pratyush",
+      "lastName": "Kumar",
+      "role": "Co-founder & CEO",
+      "education": [
+        "IIT Bombay",
+        "ETH Zurich"
+      ],
+      "past": [
+        "IBM Research",
+        "Microsoft Research",
+        "AI4Bharat"
+      ],
+      "interests": [
+        "research",
+        "nlp",
+        "open source"
+      ],
+      "hometown": null,
+      "bio": "IIT Bombay, PhD ETH Zurich; IBM and Microsoft Research; led open-source Indian-language AI at AI4Bharat.",
+      "sources": [
+        "https://www.sarvam.ai/about-us",
+        "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html"
+      ]
+    },
+    {
+      "id": "sarvam--vivek-raghavan",
+      "companyId": "sarvam",
+      "name": "Vivek Raghavan",
+      "firstName": "Vivek",
+      "lastName": "Raghavan",
+      "role": "Co-founder",
+      "education": [
+        "IIT Delhi",
+        "Carnegie Mellon University"
+      ],
+      "past": [
+        "UIDAI (Aadhaar)",
+        "AI4Bharat"
+      ],
+      "interests": [
+        "public infrastructure",
+        "space"
+      ],
+      "hometown": null,
+      "bio": "IIT Delhi, PhD CMU; a decade building India's digital public infrastructure including Aadhaar.",
+      "sources": [
+        "https://www.sarvam.ai/about-us",
+        "https://www.business-standard.com/companies/start-ups/sarvam-ai-story-history-founders-pratyush-kumar-vivek-raghavan-126021900804_1.html"
+      ]
+    },
+    {
+      "id": "browserstack--ritesh-arora",
+      "companyId": "browserstack",
+      "name": "Ritesh Arora",
+      "firstName": "Ritesh",
+      "lastName": "Arora",
+      "role": "Co-founder & CEO",
+      "education": [
+        "IIT Bombay"
+      ],
+      "past": [
+        "Downcase"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "B.Tech CSE, IIT Bombay (2006); co-founded BrowserStack with his IIT roommate after two earlier startups.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/BrowserStack",
+        "https://acr.iitbombay.org/awards/mr-ritesh-arora/"
+      ]
+    },
+    {
+      "id": "browserstack--nakul-aggarwal",
+      "companyId": "browserstack",
+      "name": "Nakul Aggarwal",
+      "firstName": "Nakul",
+      "lastName": "Aggarwal",
+      "role": "Co-founder & CTO",
+      "education": [
+        "IIT Bombay"
+      ],
+      "past": [
+        "Downcase"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "IIT Bombay CS (2006); heads technology at BrowserStack.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/BrowserStack",
+        "https://acr.iitbombay.org/awards/mr-ritesh-arora/"
+      ]
+    },
+    {
+      "id": "smallcase--vasanth-kamath",
+      "companyId": "smallcase",
+      "name": "Vasanth Kamath",
+      "firstName": "Vasanth",
+      "lastName": "Kamath",
+      "role": "Co-founder & CEO",
+      "education": [
+        "IIT Kharagpur"
+      ],
+      "past": [
+        "Tracxn"
+      ],
+      "interests": [],
+      "hometown": "Mangaluru",
+      "bio": "IIT Kharagpur; early employee at Tracxn where he researched 20,000+ startups.",
+      "sources": [
+        "https://yourstory.com/2021/10/turning-point-smallcase-zerodha-stock-trading",
+        "https://india.entrepreneur.com/technology/how-smallcase-is-making-equity-investments-simpler/344293"
+      ]
+    },
+    {
+      "id": "smallcase--anugrah-shrivastava",
+      "companyId": "smallcase",
+      "name": "Anugrah Shrivastava",
+      "firstName": "Anugrah",
+      "lastName": "Shrivastava",
+      "role": "Co-founder",
+      "education": [
+        "IIT Kharagpur"
+      ],
+      "past": [
+        "Nomura"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "IIT Kharagpur; built equity structured products at Nomura.",
+      "sources": [
+        "https://yourstory.com/2021/10/turning-point-smallcase-zerodha-stock-trading",
+        "https://india.entrepreneur.com/technology/how-smallcase-is-making-equity-investments-simpler/344293"
+      ]
+    },
+    {
+      "id": "smallcase--rohan-gupta",
+      "companyId": "smallcase",
+      "name": "Rohan Gupta",
+      "firstName": "Rohan",
+      "lastName": "Gupta",
+      "role": "Co-founder",
+      "education": [
+        "IIT Kharagpur"
+      ],
+      "past": [
+        "Goldman Sachs"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "IIT Kharagpur; technology at Goldman Sachs.",
+      "sources": [
+        "https://yourstory.com/2021/10/turning-point-smallcase-zerodha-stock-trading",
+        "https://india.entrepreneur.com/technology/how-smallcase-is-making-equity-investments-simpler/344293"
+      ]
+    },
+    {
+      "id": "atlan--prukalpa-sankar",
+      "companyId": "atlan",
+      "name": "Prukalpa Sankar",
+      "firstName": "Prukalpa",
+      "lastName": "Sankar",
+      "role": "Co-founder & Co-CEO",
+      "education": [
+        "NTU Singapore"
+      ],
+      "past": [
+        "SocialCops"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "B.Eng NTU; co-founded SocialCops, a data-for-good company, before Atlan.",
+      "sources": [
+        "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company",
+        "https://atlan.com/authors/prukalpa-sankar/"
+      ]
+    },
+    {
+      "id": "atlan--varun-banka",
+      "companyId": "atlan",
+      "name": "Varun Banka",
+      "firstName": "Varun",
+      "lastName": "Banka",
+      "role": "Co-founder & Co-CEO",
+      "education": [
+        "NTU Singapore"
+      ],
+      "past": [
+        "SocialCops"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "NTU alum; co-founded SocialCops with Prukalpa.",
+      "sources": [
+        "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company",
+        "https://atlan.com/authors/prukalpa-sankar/"
+      ]
+    },
+    {
+      "id": "rapido--aravind-sanka",
+      "companyId": "rapido",
+      "name": "Aravind Sanka",
+      "firstName": "Aravind",
+      "lastName": "Sanka",
+      "role": "Co-founder",
+      "education": [
+        "IIT Bhubaneswar"
+      ],
+      "past": [
+        "Flipkart"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "First batch of IIT Bhubaneswar (mechanical); worked at Flipkart.",
+      "sources": [
+        "https://startuptalky.com/rapido-success-story/",
+        "https://westbridgecap.com/people/founder/pavan-guntupalli"
+      ]
+    },
+    {
+      "id": "rapido--pavan-guntupalli",
+      "companyId": "rapido",
+      "name": "Pavan Guntupalli",
+      "firstName": "Pavan",
+      "lastName": "Guntupalli",
+      "role": "Co-founder",
+      "education": [
+        "IIT Kharagpur"
+      ],
+      "past": [
+        "Samsung"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "IIT Kharagpur; software developer at Samsung; fluent in Korean.",
+      "sources": [
+        "https://startuptalky.com/rapido-success-story/",
+        "https://westbridgecap.com/people/founder/pavan-guntupalli"
+      ]
+    },
+    {
+      "id": "rapido--rishikesh-sr",
+      "companyId": "rapido",
+      "name": "Rishikesh SR",
+      "firstName": "Rishikesh",
+      "lastName": "SR",
+      "role": "Co-founder",
+      "education": [
+        "PES University"
+      ],
+      "past": [],
+      "interests": [],
+      "hometown": null,
+      "bio": "BE in computer science from PES University.",
+      "sources": [
+        "https://startuptalky.com/rapido-success-story/",
+        "https://westbridgecap.com/people/founder/pavan-guntupalli"
+      ]
+    },
+    {
+      "id": "hasura--tanmai-gopal",
+      "companyId": "hasura",
+      "name": "Tanmai Gopal",
+      "firstName": "Tanmai",
+      "lastName": "Gopal",
+      "role": "Co-founder & CEO",
+      "education": [
+        "IIT Madras"
+      ],
+      "past": [
+        "34 Cross"
+      ],
+      "interests": [
+        "open source",
+        "teaching"
+      ],
+      "hometown": null,
+      "bio": "Dual degree CSE, IIT Madras (2012); co-created the Hasura GraphQL Engine; teaches modern app development at IIT Madras.",
+      "sources": [
+        "https://analyticsindiamag.com/ai-features/why-hasuras-entry-into-the-unicorn-is-a-major-milestone-for-indias-open-source-ecosystem",
+        "https://acr.iitm.ac.in/shri-tanmai-gopal-dd-cs-12-head-engineering-co-founder-hasura-core-tech-startup/"
+      ]
+    },
+    {
+      "id": "hasura--rajoshi-ghosh",
+      "companyId": "hasura",
+      "name": "Rajoshi Ghosh",
+      "firstName": "Rajoshi",
+      "lastName": "Ghosh",
+      "role": "Co-founder",
+      "education": [
+        "NUS"
+      ],
+      "past": [
+        "34 Cross"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "Computational biology at NUS; started in research before entrepreneurship.",
+      "sources": [
+        "https://analyticsindiamag.com/ai-features/why-hasuras-entry-into-the-unicorn-is-a-major-milestone-for-indias-open-source-ecosystem",
+        "https://acr.iitm.ac.in/shri-tanmai-gopal-dd-cs-12-head-engineering-co-founder-hasura-core-tech-startup/"
+      ]
+    },
+    {
+      "id": "cred--kunal-shah",
+      "companyId": "cred",
+      "name": "Kunal Shah",
+      "firstName": "Kunal",
+      "lastName": "Shah",
+      "role": "Founder & CEO",
+      "education": [
+        "Wilson College, Mumbai"
+      ],
+      "past": [
+        "FreeCharge",
+        "Snapdeal",
+        "PaisaBack"
+      ],
+      "interests": [
+        "philosophy",
+        "angel investing"
+      ],
+      "hometown": null,
+      "bio": "BA in philosophy from Wilson College; co-founded FreeCharge (acquired by Snapdeal).",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kunal_Shah"
+      ]
+    },
+    {
+      "id": "krutrim--bhavish-aggarwal",
+      "companyId": "krutrim",
+      "name": "Bhavish Aggarwal",
+      "firstName": "Bhavish",
+      "lastName": "Aggarwal",
+      "role": "Founder",
+      "education": [
+        "IIT Bombay"
+      ],
+      "past": [
+        "Microsoft Research",
+        "Ola"
+      ],
+      "interests": [],
+      "hometown": null,
+      "bio": "IIT Bombay; Microsoft Research India; founded Ola before Krutrim.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bhavish_Aggarwal"
+      ]
+    }
+  ]
+}
