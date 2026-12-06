@@ -205,4 +205,4 @@ curated.json + yc-oss ─► build-db ─► startups.json ┤
 
 ---
 
-*Hours spent: ___ · Hosted link: ___ · Repo: ___*
+*Hours spent: ___ · Hosted link: https://sutra-cold-emailing.vercel.app/ · Repo: https://github.com/khushiiii24/sutra*
