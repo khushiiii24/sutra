@@ -1,6 +1,6 @@
 # Sutra: methodology
 
-*Proofr founding full-stack internship assignment. Copy this into a Google Doc, keep the headings in this order, and share it as "anyone with the link".*
+*Proofr founding full-stack internship assignment.*
 
 ---
 
